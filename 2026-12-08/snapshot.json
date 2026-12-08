@@ -4797,15 +4797,14 @@
         },
         {
           "date": "2026-12-07",
-          "flow": null,
+          "flow": 214.0,
           "price": 47399.07,
-          "status": "部分披露",
-          "provisionalFlow": 343.8
+          "status": "完整"
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-08T03:05:15Z",
+        "executedAt": "2026-12-08T07:35:10Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4820,6 +4819,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-08 11:03 核对；美东 12月7日 BTC 部分披露暂计 +343.8M（FBTC +340.4M / HODL +3.4M / IBIT 及其余待更新）、ETH 暂全栏未披露待核实；12月4日 BTC 完整 -535.7M、ETH 完整 -70.0M；12月3日 BTC 完整 -715.6M、ETH 部分披露暂计 -155.3M（EZET 仍待披露），原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-08 15:35 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
@@ -7140,14 +7143,14 @@
         },
         {
           "date": "2026-12-07",
-          "flow": null,
+          "flow": -33.6,
           "price": 1441.86,
-          "status": "待核实"
+          "status": "完整"
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-08T03:05:15Z",
+        "executedAt": "2026-12-08T07:35:10Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7162,6 +7165,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-08 11:03 核对；美东 12月7日 BTC 部分披露暂计 +343.8M（FBTC +340.4M / HODL +3.4M / IBIT 及其余待更新）、ETH 暂全栏未披露待核实；12月4日 BTC 完整 -535.7M、ETH 完整 -70.0M；12月3日 BTC 完整 -715.6M、ETH 部分披露暂计 -155.3M（EZET 仍待披露），原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-08 15:35 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
