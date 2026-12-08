@@ -48056,6 +48056,940 @@
         ],
         "metricDefinitions": []
       }
+    },
+    "gpu_token": {
+      "rows": [
+        {
+          "day": "2026-09-08",
+          "h100Sd": null,
+          "h100Ornn": 3.09,
+          "b200Sd": null,
+          "b200Ornn": 6.74,
+          "b300Sd": null,
+          "b300Ornn": 12.26,
+          "sdllmtk": 0.973
+        },
+        {
+          "day": "2026-09-09",
+          "h100Sd": null,
+          "h100Ornn": 2.91,
+          "b200Sd": null,
+          "b200Ornn": 6.86,
+          "b300Sd": null,
+          "b300Ornn": 12.19,
+          "sdllmtk": 0.9745
+        },
+        {
+          "day": "2026-09-10",
+          "h100Sd": null,
+          "h100Ornn": 2.84,
+          "b200Sd": null,
+          "b200Ornn": 6.89,
+          "b300Sd": null,
+          "b300Ornn": 11.19,
+          "sdllmtk": 0.9754
+        },
+        {
+          "day": "2026-09-11",
+          "h100Sd": null,
+          "h100Ornn": 2.87,
+          "b200Sd": null,
+          "b200Ornn": 6.82,
+          "b300Sd": null,
+          "b300Ornn": 11.01,
+          "sdllmtk": 0.9865
+        },
+        {
+          "day": "2026-09-12",
+          "h100Sd": null,
+          "h100Ornn": 2.77,
+          "b200Sd": null,
+          "b200Ornn": 6.82,
+          "b300Sd": null,
+          "b300Ornn": 10.91,
+          "sdllmtk": 0.976
+        },
+        {
+          "day": "2026-09-13",
+          "h100Sd": null,
+          "h100Ornn": 2.75,
+          "b200Sd": null,
+          "b200Ornn": 7.2,
+          "b300Sd": null,
+          "b300Ornn": 11.12,
+          "sdllmtk": 0.9682
+        },
+        {
+          "day": "2026-09-14",
+          "h100Sd": null,
+          "h100Ornn": 2.67,
+          "b200Sd": null,
+          "b200Ornn": 7.13,
+          "b300Sd": null,
+          "b300Ornn": 10.73,
+          "sdllmtk": 0.9543
+        },
+        {
+          "day": "2026-09-15",
+          "h100Sd": null,
+          "h100Ornn": 2.59,
+          "b200Sd": null,
+          "b200Ornn": 7.19,
+          "b300Sd": null,
+          "b300Ornn": 11.24,
+          "sdllmtk": 0.9527
+        },
+        {
+          "day": "2026-09-16",
+          "h100Sd": null,
+          "h100Ornn": 2.62,
+          "b200Sd": null,
+          "b200Ornn": 7.03,
+          "b300Sd": null,
+          "b300Ornn": 11.77,
+          "sdllmtk": 0.9485
+        },
+        {
+          "day": "2026-09-17",
+          "h100Sd": null,
+          "h100Ornn": 2.93,
+          "b200Sd": null,
+          "b200Ornn": 7.14,
+          "b300Sd": null,
+          "b300Ornn": 11.88,
+          "sdllmtk": 0.9551
+        },
+        {
+          "day": "2026-09-18",
+          "h100Sd": null,
+          "h100Ornn": 3.07,
+          "b200Sd": null,
+          "b200Ornn": 7.31,
+          "b300Sd": null,
+          "b300Ornn": 11.38,
+          "sdllmtk": 1.0093
+        },
+        {
+          "day": "2026-09-19",
+          "h100Sd": null,
+          "h100Ornn": 2.69,
+          "b200Sd": null,
+          "b200Ornn": 7.56,
+          "b300Sd": null,
+          "b300Ornn": 11.31,
+          "sdllmtk": 1.0088
+        },
+        {
+          "day": "2026-09-20",
+          "h100Sd": null,
+          "h100Ornn": 2.64,
+          "b200Sd": null,
+          "b200Ornn": 7.71,
+          "b300Sd": null,
+          "b300Ornn": 11.53,
+          "sdllmtk": 0.9979
+        },
+        {
+          "day": "2026-09-21",
+          "h100Sd": null,
+          "h100Ornn": 2.86,
+          "b200Sd": null,
+          "b200Ornn": 7.71,
+          "b300Sd": null,
+          "b300Ornn": 11.67,
+          "sdllmtk": 0.9959
+        },
+        {
+          "day": "2026-09-22",
+          "h100Sd": null,
+          "h100Ornn": 2.93,
+          "b200Sd": null,
+          "b200Ornn": 7.84,
+          "b300Sd": null,
+          "b300Ornn": 11.26,
+          "sdllmtk": 0.9649
+        },
+        {
+          "day": "2026-09-23",
+          "h100Sd": null,
+          "h100Ornn": 3.01,
+          "b200Sd": null,
+          "b200Ornn": 7.97,
+          "b300Sd": null,
+          "b300Ornn": 10.84,
+          "sdllmtk": 0.9582
+        },
+        {
+          "day": "2026-09-24",
+          "h100Sd": null,
+          "h100Ornn": 2.94,
+          "b200Sd": null,
+          "b200Ornn": 8.02,
+          "b300Sd": null,
+          "b300Ornn": 11.76,
+          "sdllmtk": 0.9615
+        },
+        {
+          "day": "2026-09-25",
+          "h100Sd": null,
+          "h100Ornn": 2.67,
+          "b200Sd": null,
+          "b200Ornn": 8.05,
+          "b300Sd": null,
+          "b300Ornn": 12.63,
+          "sdllmtk": 0.9732
+        },
+        {
+          "day": "2026-09-26",
+          "h100Sd": null,
+          "h100Ornn": 2.56,
+          "b200Sd": null,
+          "b200Ornn": 8.05,
+          "b300Sd": null,
+          "b300Ornn": 12.47,
+          "sdllmtk": 0.9938
+        },
+        {
+          "day": "2026-09-27",
+          "h100Sd": null,
+          "h100Ornn": 2.5,
+          "b200Sd": null,
+          "b200Ornn": 8.09,
+          "b300Sd": null,
+          "b300Ornn": 12.68,
+          "sdllmtk": 0.9961
+        },
+        {
+          "day": "2026-09-28",
+          "h100Sd": null,
+          "h100Ornn": 2.58,
+          "b200Sd": null,
+          "b200Ornn": 8.13,
+          "b300Sd": null,
+          "b300Ornn": 12.61,
+          "sdllmtk": 1.0047
+        },
+        {
+          "day": "2026-09-29",
+          "h100Sd": null,
+          "h100Ornn": 2.79,
+          "b200Sd": null,
+          "b200Ornn": 8.12,
+          "b300Sd": null,
+          "b300Ornn": 11.76,
+          "sdllmtk": 1.0063
+        },
+        {
+          "day": "2026-09-30",
+          "h100Sd": null,
+          "h100Ornn": 2.69,
+          "b200Sd": null,
+          "b200Ornn": 8.05,
+          "b300Sd": null,
+          "b300Ornn": 12.27,
+          "sdllmtk": 0.9824
+        },
+        {
+          "day": "2026-10-01",
+          "h100Sd": null,
+          "h100Ornn": 2.99,
+          "b200Sd": null,
+          "b200Ornn": 7.91,
+          "b300Sd": null,
+          "b300Ornn": 12.45,
+          "sdllmtk": 0.9683
+        },
+        {
+          "day": "2026-10-02",
+          "h100Sd": null,
+          "h100Ornn": 2.72,
+          "b200Sd": null,
+          "b200Ornn": 7.88,
+          "b300Sd": null,
+          "b300Ornn": 12.59,
+          "sdllmtk": 0.9374
+        },
+        {
+          "day": "2026-10-03",
+          "h100Sd": null,
+          "h100Ornn": 2.7,
+          "b200Sd": null,
+          "b200Ornn": 7.8,
+          "b300Sd": null,
+          "b300Ornn": 11.04,
+          "sdllmtk": 0.9536
+        },
+        {
+          "day": "2026-10-04",
+          "h100Sd": null,
+          "h100Ornn": 2.46,
+          "b200Sd": null,
+          "b200Ornn": 7.62,
+          "b300Sd": null,
+          "b300Ornn": 11.21,
+          "sdllmtk": 0.9554
+        },
+        {
+          "day": "2026-10-05",
+          "h100Sd": null,
+          "h100Ornn": 2.66,
+          "b200Sd": null,
+          "b200Ornn": 7.55,
+          "b300Sd": null,
+          "b300Ornn": 12.01,
+          "sdllmtk": 0.9762
+        },
+        {
+          "day": "2026-10-06",
+          "h100Sd": null,
+          "h100Ornn": 2.84,
+          "b200Sd": null,
+          "b200Ornn": 7.57,
+          "b300Sd": null,
+          "b300Ornn": 13.13,
+          "sdllmtk": 0.9853
+        },
+        {
+          "day": "2026-10-07",
+          "h100Sd": null,
+          "h100Ornn": 2.85,
+          "b200Sd": null,
+          "b200Ornn": 7.52,
+          "b300Sd": null,
+          "b300Ornn": 13.01,
+          "sdllmtk": 0.9931
+        },
+        {
+          "day": "2026-10-08",
+          "h100Sd": null,
+          "h100Ornn": 2.78,
+          "b200Sd": null,
+          "b200Ornn": 7.51,
+          "b300Sd": null,
+          "b300Ornn": 12.97,
+          "sdllmtk": 0.9831
+        },
+        {
+          "day": "2026-10-09",
+          "h100Sd": null,
+          "h100Ornn": 2.85,
+          "b200Sd": null,
+          "b200Ornn": 7.47,
+          "b300Sd": null,
+          "b300Ornn": 13.04,
+          "sdllmtk": 0.9792
+        },
+        {
+          "day": "2026-10-10",
+          "h100Sd": null,
+          "h100Ornn": 2.65,
+          "b200Sd": null,
+          "b200Ornn": 7.53,
+          "b300Sd": null,
+          "b300Ornn": 13.59,
+          "sdllmtk": 0.9721
+        },
+        {
+          "day": "2026-10-11",
+          "h100Sd": null,
+          "h100Ornn": 2.67,
+          "b200Sd": null,
+          "b200Ornn": 7.38,
+          "b300Sd": null,
+          "b300Ornn": 13.81,
+          "sdllmtk": 0.9726
+        },
+        {
+          "day": "2026-10-12",
+          "h100Sd": null,
+          "h100Ornn": 3,
+          "b200Sd": null,
+          "b200Ornn": 7.45,
+          "b300Sd": null,
+          "b300Ornn": 14.23,
+          "sdllmtk": 0.9742
+        },
+        {
+          "day": "2026-10-13",
+          "h100Sd": null,
+          "h100Ornn": 3.19,
+          "b200Sd": null,
+          "b200Ornn": 7.9,
+          "b300Sd": null,
+          "b300Ornn": 13.83,
+          "sdllmtk": 0.9706
+        },
+        {
+          "day": "2026-10-14",
+          "h100Sd": null,
+          "h100Ornn": 3.27,
+          "b200Sd": null,
+          "b200Ornn": 7.89,
+          "b300Sd": null,
+          "b300Ornn": 12.61,
+          "sdllmtk": 0.9747
+        },
+        {
+          "day": "2026-10-15",
+          "h100Sd": null,
+          "h100Ornn": 2.93,
+          "b200Sd": null,
+          "b200Ornn": 7.93,
+          "b300Sd": null,
+          "b300Ornn": 12.31,
+          "sdllmtk": 0.9752
+        },
+        {
+          "day": "2026-10-16",
+          "h100Sd": null,
+          "h100Ornn": 2.8,
+          "b200Sd": null,
+          "b200Ornn": 8.3,
+          "b300Sd": null,
+          "b300Ornn": 11.74,
+          "sdllmtk": 0.9588
+        },
+        {
+          "day": "2026-10-17",
+          "h100Sd": null,
+          "h100Ornn": 2.8,
+          "b200Sd": null,
+          "b200Ornn": 8.51,
+          "b300Sd": null,
+          "b300Ornn": 11.36,
+          "sdllmtk": 0.9419
+        },
+        {
+          "day": "2026-10-18",
+          "h100Sd": null,
+          "h100Ornn": 2.81,
+          "b200Sd": null,
+          "b200Ornn": 8.49,
+          "b300Sd": null,
+          "b300Ornn": 11.17,
+          "sdllmtk": 0.9432
+        },
+        {
+          "day": "2026-10-19",
+          "h100Sd": null,
+          "h100Ornn": 2.99,
+          "b200Sd": null,
+          "b200Ornn": 8.41,
+          "b300Sd": null,
+          "b300Ornn": 11.47,
+          "sdllmtk": 0.9523
+        },
+        {
+          "day": "2026-10-20",
+          "h100Sd": null,
+          "h100Ornn": 3.23,
+          "b200Sd": null,
+          "b200Ornn": 9.16,
+          "b300Sd": null,
+          "b300Ornn": 11.49,
+          "sdllmtk": 0.9552
+        },
+        {
+          "day": "2026-10-21",
+          "h100Sd": null,
+          "h100Ornn": 3.1,
+          "b200Sd": null,
+          "b200Ornn": 9.37,
+          "b300Sd": null,
+          "b300Ornn": 10.84,
+          "sdllmtk": 0.9447
+        },
+        {
+          "day": "2026-10-22",
+          "h100Sd": null,
+          "h100Ornn": 3.12,
+          "b200Sd": null,
+          "b200Ornn": 9.39,
+          "b300Sd": null,
+          "b300Ornn": 11.49,
+          "sdllmtk": 0.948
+        },
+        {
+          "day": "2026-10-23",
+          "h100Sd": null,
+          "h100Ornn": 3.15,
+          "b200Sd": null,
+          "b200Ornn": 9.59,
+          "b300Sd": null,
+          "b300Ornn": 11.29,
+          "sdllmtk": 0.9348
+        },
+        {
+          "day": "2026-10-24",
+          "h100Sd": null,
+          "h100Ornn": 2.93,
+          "b200Sd": null,
+          "b200Ornn": 9.58,
+          "b300Sd": null,
+          "b300Ornn": 11.43,
+          "sdllmtk": 0.9364
+        },
+        {
+          "day": "2026-10-25",
+          "h100Sd": null,
+          "h100Ornn": 3.13,
+          "b200Sd": null,
+          "b200Ornn": 9.76,
+          "b300Sd": null,
+          "b300Ornn": 11.69,
+          "sdllmtk": 0.9526
+        },
+        {
+          "day": "2026-10-26",
+          "h100Sd": null,
+          "h100Ornn": 3.3,
+          "b200Sd": null,
+          "b200Ornn": 9.72,
+          "b300Sd": null,
+          "b300Ornn": 11.71,
+          "sdllmtk": 0.9236
+        },
+        {
+          "day": "2026-10-27",
+          "h100Sd": null,
+          "h100Ornn": 3.33,
+          "b200Sd": null,
+          "b200Ornn": 9.7,
+          "b300Sd": null,
+          "b300Ornn": 12.4,
+          "sdllmtk": 0.9226
+        },
+        {
+          "day": "2026-10-28",
+          "h100Sd": null,
+          "h100Ornn": 2.95,
+          "b200Sd": null,
+          "b200Ornn": 9.85,
+          "b300Sd": null,
+          "b300Ornn": 13,
+          "sdllmtk": 0.9141
+        },
+        {
+          "day": "2026-10-29",
+          "h100Sd": null,
+          "h100Ornn": 2.92,
+          "b200Sd": null,
+          "b200Ornn": 9.84,
+          "b300Sd": null,
+          "b300Ornn": 13,
+          "sdllmtk": 0.906
+        },
+        {
+          "day": "2026-10-30",
+          "h100Sd": null,
+          "h100Ornn": 3.03,
+          "b200Sd": null,
+          "b200Ornn": 9.77,
+          "b300Sd": null,
+          "b300Ornn": 12.84,
+          "sdllmtk": 0.8946
+        },
+        {
+          "day": "2026-10-31",
+          "h100Sd": null,
+          "h100Ornn": 3,
+          "b200Sd": null,
+          "b200Ornn": 9.54,
+          "b300Sd": null,
+          "b300Ornn": 12.31,
+          "sdllmtk": 0.8856
+        },
+        {
+          "day": "2026-11-01",
+          "h100Sd": null,
+          "h100Ornn": 3.02,
+          "b200Sd": null,
+          "b200Ornn": 9.44,
+          "b300Sd": null,
+          "b300Ornn": 12.14,
+          "sdllmtk": 0.8875
+        },
+        {
+          "day": "2026-11-02",
+          "h100Sd": null,
+          "h100Ornn": 3.38,
+          "b200Sd": null,
+          "b200Ornn": 9.41,
+          "b300Sd": null,
+          "b300Ornn": 12.44,
+          "sdllmtk": 0.8847
+        },
+        {
+          "day": "2026-11-03",
+          "h100Sd": null,
+          "h100Ornn": 3.53,
+          "b200Sd": null,
+          "b200Ornn": 9.41,
+          "b300Sd": null,
+          "b300Ornn": 12.43,
+          "sdllmtk": 0.8733
+        },
+        {
+          "day": "2026-11-04",
+          "h100Sd": null,
+          "h100Ornn": 3.52,
+          "b200Sd": null,
+          "b200Ornn": 9.45,
+          "b300Sd": null,
+          "b300Ornn": 12.5,
+          "sdllmtk": 0.8618
+        },
+        {
+          "day": "2026-11-05",
+          "h100Sd": null,
+          "h100Ornn": 3.13,
+          "b200Sd": null,
+          "b200Ornn": 9.46,
+          "b300Sd": null,
+          "b300Ornn": 12.44,
+          "sdllmtk": 0.8504
+        },
+        {
+          "day": "2026-11-06",
+          "h100Sd": null,
+          "h100Ornn": 3.28,
+          "b200Sd": null,
+          "b200Ornn": 9.53,
+          "b300Sd": null,
+          "b300Ornn": 13.16,
+          "sdllmtk": 0.8476
+        },
+        {
+          "day": "2026-11-07",
+          "h100Sd": 3.04,
+          "h100Ornn": 3.1,
+          "b200Sd": 6.8,
+          "b200Ornn": 9.88,
+          "b300Sd": 7.69,
+          "b300Ornn": 13.1,
+          "sdllmtk": 0.8338
+        },
+        {
+          "day": "2026-11-08",
+          "h100Sd": 3,
+          "h100Ornn": 3.37,
+          "b200Sd": 6.81,
+          "b200Ornn": 9.94,
+          "b300Sd": 7.69,
+          "b300Ornn": 12.4,
+          "sdllmtk": 0.8252
+        },
+        {
+          "day": "2026-11-09",
+          "h100Sd": 3.01,
+          "h100Ornn": 3.3,
+          "b200Sd": 6.84,
+          "b200Ornn": 9.9,
+          "b300Sd": 7.68,
+          "b300Ornn": 12.37,
+          "sdllmtk": 0.8209
+        },
+        {
+          "day": "2026-11-10",
+          "h100Sd": 3.06,
+          "h100Ornn": 3.1,
+          "b200Sd": 6.97,
+          "b200Ornn": 9.9,
+          "b300Sd": 7.68,
+          "b300Ornn": 11.5,
+          "sdllmtk": 0.8132
+        },
+        {
+          "day": "2026-11-11",
+          "h100Sd": 3.06,
+          "h100Ornn": 3.25,
+          "b200Sd": 6.84,
+          "b200Ornn": 9.84,
+          "b300Sd": 7.67,
+          "b300Ornn": 9.7,
+          "sdllmtk": 0.8163
+        },
+        {
+          "day": "2026-11-12",
+          "h100Sd": 3.06,
+          "h100Ornn": 3.39,
+          "b200Sd": 6.97,
+          "b200Ornn": 9.78,
+          "b300Sd": 7.67,
+          "b300Ornn": 9.93,
+          "sdllmtk": 0.8059
+        },
+        {
+          "day": "2026-11-13",
+          "h100Sd": 3.1,
+          "h100Ornn": 3.29,
+          "b200Sd": 6.87,
+          "b200Ornn": 9.72,
+          "b300Sd": 7.67,
+          "b300Ornn": 10.52,
+          "sdllmtk": 0.8052
+        },
+        {
+          "day": "2026-11-14",
+          "h100Sd": 3.13,
+          "h100Ornn": 3.19,
+          "b200Sd": 7.03,
+          "b200Ornn": 9.66,
+          "b300Sd": 7.67,
+          "b300Ornn": 10.82,
+          "sdllmtk": 0.7938
+        },
+        {
+          "day": "2026-11-15",
+          "h100Sd": 3.1,
+          "h100Ornn": 3.06,
+          "b200Sd": 6.87,
+          "b200Ornn": 9.66,
+          "b300Sd": 7.67,
+          "b300Ornn": 10.89,
+          "sdllmtk": 0.8028
+        },
+        {
+          "day": "2026-11-16",
+          "h100Sd": 3.08,
+          "h100Ornn": 3.16,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.7,
+          "b300Sd": 7.65,
+          "b300Ornn": 11.23,
+          "sdllmtk": 0.7927
+        },
+        {
+          "day": "2026-11-17",
+          "h100Sd": 3.07,
+          "h100Ornn": 2.92,
+          "b200Sd": 7.1,
+          "b200Ornn": 9.43,
+          "b300Sd": 7.65,
+          "b300Ornn": 11.3,
+          "sdllmtk": 0.7938
+        },
+        {
+          "day": "2026-11-18",
+          "h100Sd": 3.01,
+          "h100Ornn": 2.93,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.21,
+          "b300Sd": 7.47,
+          "b300Ornn": 11.66,
+          "sdllmtk": 0.7566
+        },
+        {
+          "day": "2026-11-19",
+          "h100Sd": 3.11,
+          "h100Ornn": 2.78,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.17,
+          "b300Sd": 7.47,
+          "b300Ornn": 11.66,
+          "sdllmtk": 0.7051
+        },
+        {
+          "day": "2026-11-20",
+          "h100Sd": 3.08,
+          "h100Ornn": 2.9,
+          "b200Sd": 7.1,
+          "b200Ornn": 9.1,
+          "b300Sd": 7.59,
+          "b300Ornn": 11.59,
+          "sdllmtk": 0.6793
+        },
+        {
+          "day": "2026-11-21",
+          "h100Sd": 3.09,
+          "h100Ornn": 2.89,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.09,
+          "b300Sd": 7.59,
+          "b300Ornn": 11.51,
+          "sdllmtk": 0.6472
+        },
+        {
+          "day": "2026-11-22",
+          "h100Sd": 3.1,
+          "h100Ornn": 2.91,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.08,
+          "b300Sd": 7.59,
+          "b300Ornn": 11.46,
+          "sdllmtk": 0.632
+        },
+        {
+          "day": "2026-11-23",
+          "h100Sd": 3.09,
+          "h100Ornn": 3.03,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.06,
+          "b300Sd": 7.58,
+          "b300Ornn": 11.19,
+          "sdllmtk": 0.6198
+        },
+        {
+          "day": "2026-11-24",
+          "h100Sd": 3.1,
+          "h100Ornn": 3.16,
+          "b200Sd": 6.94,
+          "b200Ornn": 9.07,
+          "b300Sd": 7.58,
+          "b300Ornn": 10.87,
+          "sdllmtk": 0.6138
+        },
+        {
+          "day": "2026-11-25",
+          "h100Sd": 3.08,
+          "h100Ornn": 3.1,
+          "b200Sd": 6.99,
+          "b200Ornn": 9.76,
+          "b300Sd": 7.72,
+          "b300Ornn": 10.83,
+          "sdllmtk": 0.6104
+        },
+        {
+          "day": "2026-11-26",
+          "h100Sd": 3.07,
+          "h100Ornn": 3.19,
+          "b200Sd": 7.02,
+          "b200Ornn": 9.78,
+          "b300Sd": 7.84,
+          "b300Ornn": 10.89,
+          "sdllmtk": 0.6042
+        },
+        {
+          "day": "2026-11-27",
+          "h100Sd": 3.07,
+          "h100Ornn": 3.07,
+          "b200Sd": 7.02,
+          "b200Ornn": 9.64,
+          "b300Sd": 7.84,
+          "b300Ornn": 10.87,
+          "sdllmtk": 0.5977
+        },
+        {
+          "day": "2026-11-28",
+          "h100Sd": 3.07,
+          "h100Ornn": 3.13,
+          "b200Sd": 7.21,
+          "b200Ornn": 9.53,
+          "b300Sd": 7.84,
+          "b300Ornn": 10.79,
+          "sdllmtk": 0.5879
+        },
+        {
+          "day": "2026-11-29",
+          "h100Sd": 3.08,
+          "h100Ornn": 3.2,
+          "b200Sd": 7.21,
+          "b200Ornn": 9.49,
+          "b300Sd": 7.84,
+          "b300Ornn": 10.72,
+          "sdllmtk": 0.5872
+        },
+        {
+          "day": "2026-11-30",
+          "h100Sd": 3.04,
+          "h100Ornn": 3.13,
+          "b200Sd": 7.21,
+          "b200Ornn": 9.25,
+          "b300Sd": 7.83,
+          "b300Ornn": 10.81,
+          "sdllmtk": 0.5833
+        },
+        {
+          "day": "2026-12-01",
+          "h100Sd": 3.1,
+          "h100Ornn": 2.87,
+          "b200Sd": 7.48,
+          "b200Ornn": 8.95,
+          "b300Sd": 8.56,
+          "b300Ornn": 10.71,
+          "sdllmtk": 0.602
+        },
+        {
+          "day": "2026-12-02",
+          "h100Sd": 3.12,
+          "h100Ornn": 2.98,
+          "b200Sd": 7.49,
+          "b200Ornn": 8.92,
+          "b300Sd": 8.71,
+          "b300Ornn": 10.76,
+          "sdllmtk": 0.6096
+        },
+        {
+          "day": "2026-12-03",
+          "h100Sd": 3.21,
+          "h100Ornn": 2.92,
+          "b200Sd": 7.68,
+          "b200Ornn": 8.77,
+          "b300Sd": 8.71,
+          "b300Ornn": 10.73,
+          "sdllmtk": 0.6437
+        },
+        {
+          "day": "2026-12-04",
+          "h100Sd": 3.19,
+          "h100Ornn": 3.03,
+          "b200Sd": 7.64,
+          "b200Ornn": 8.71,
+          "b300Sd": 8.61,
+          "b300Ornn": 10.74,
+          "sdllmtk": 0.6825
+        },
+        {
+          "day": "2026-12-05",
+          "h100Sd": 3.18,
+          "h100Ornn": 2.84,
+          "b200Sd": 7.64,
+          "b200Ornn": 8.63,
+          "b300Sd": 8.61,
+          "b300Ornn": 10.63,
+          "sdllmtk": 0.7334
+        },
+        {
+          "day": "2026-12-06",
+          "h100Sd": 3.19,
+          "h100Ornn": 2.85,
+          "b200Sd": 7.65,
+          "b200Ornn": 8.6,
+          "b300Sd": 8.61,
+          "b300Ornn": 10.45,
+          "sdllmtk": null
+        }
+      ],
+      "source": {
+        "label": "Silicon Data / Ornn OCPI",
+        "executedAt": "2026-12-08T00:51:09Z",
+        "links": [
+          {
+            "label": "Silicon Data Index",
+            "url": "https://www.silicondata.com/products/silicon-index"
+          },
+          {
+            "label": "Ornn OCPI",
+            "url": "https://data.ornn.com/"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "取得数据与核对口径",
+            "detail": "SDLLMTK 11-07–11-27 用 AI Compute Tape 存档补齐，其余用官方日表；重叠 8 日一致。"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "GPU 租赁指数",
+            "definition": "H100 / B200 / B300 美元每 GPU 小时（Ornn H100 为 SXM 口径）。"
+          },
+          {
+            "label": "SDLLMTK",
+            "definition": "Silicon Data LLM Token Expenditure Index（美元／百万 Token）。"
+          }
+        ]
+      }
     }
   },
   "id": "dashboard:4e4fca47-c61a-4fe5-81c6-acb406aa09d0",
