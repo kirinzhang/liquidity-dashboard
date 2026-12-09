@@ -4850,12 +4850,12 @@
           "flow": null,
           "price": 47283.62,
           "status": "部分披露",
-          "provisionalFlow": -15.9
+          "provisionalFlow": 282.3
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-09T03:01:18Z",
+        "executedAt": "2026-12-09T07:37:12Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4870,6 +4870,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-09 11:01 核对；美东 12月8日 BTC 部分披露暂计 -15.9M（BITB -1.8M / GBTC -11.0M / BTC -3.1M / ARKB·BTCO·EZBC·HODL·MSBT 为 0，IBIT·FBTC·BRRR·BTCW 待披露）、ETH 部分披露暂计 -22.6M（ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M / TETH·ETHV·EZET·MSSE 为 0，ETHA·ETHB·FETH 待披露）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月4日 BTC 完整 -535.7M、ETH 完整 -70.0M；12月3日 BTC 完整 -715.6M、ETH 部分披露暂计 -155.3M（Farside EZET 仍待披露），原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-09 15:36 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
@@ -7199,12 +7203,12 @@
           "flow": null,
           "price": 1428.19,
           "status": "部分披露",
-          "provisionalFlow": -22.6
+          "provisionalFlow": -10.4
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-09T03:01:18Z",
+        "executedAt": "2026-12-09T07:37:12Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7219,6 +7223,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-09 11:01 核对；美东 12月8日 BTC 部分披露暂计 -15.9M（BITB -1.8M / GBTC -11.0M / BTC -3.1M / ARKB·BTCO·EZBC·HODL·MSBT 为 0，IBIT·FBTC·BRRR·BTCW 待披露）、ETH 部分披露暂计 -22.6M（ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M / TETH·ETHV·EZET·MSSE 为 0，ETHA·ETHB·FETH 待披露）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月4日 BTC 完整 -535.7M、ETH 完整 -70.0M；12月3日 BTC 完整 -715.6M、ETH 部分披露暂计 -155.3M（Farside EZET 仍待披露），原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-09 15:36 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
