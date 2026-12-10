@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "流动性日报看板 · 2026-12-10",
-  "generatedAt": "2026-12-10T03:05:06Z",
+  "generatedAt": "2026-12-10T03:48:10Z",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [],
@@ -1187,7 +1187,7 @@
       ],
       "source": {
         "label": "Coinbase Exchange / Binance Spot",
-        "executedAt": "2026-12-10T03:04:38Z",
+        "executedAt": "2026-12-10T03:47:50Z",
         "links": [
           {
             "label": "Coinbase BTC-USD",
@@ -1847,7 +1847,7 @@
       ],
       "source": {
         "label": "Coinbase Exchange / Binance Spot",
-        "executedAt": "2026-12-10T03:04:36Z",
+        "executedAt": "2026-12-10T03:47:49Z",
         "links": [
           {
             "label": "Coinbase BTC-USD",
@@ -2301,7 +2301,7 @@
       ],
       "source": {
         "label": "Binance Spot",
-        "executedAt": "2026-12-10T03:04:44Z",
+        "executedAt": "2026-12-10T03:47:53Z",
         "links": [
           {
             "label": "Binance Spot API",
@@ -2422,7 +2422,7 @@
       ],
       "source": {
         "label": "DefiLlama Fees",
-        "executedAt": "2026-12-10T03:04:37Z",
+        "executedAt": "2026-12-10T03:47:50Z",
         "links": [
           {
             "label": "DefiLlama Fees",
@@ -2442,72 +2442,72 @@
       "rows": [
         {
           "asset": "BTC",
-          "oi": 44881.04348,
-          "notional": 2197811234.902556,
-          "funding": 0.0007609800000000001,
-          "notionalChange": 0.24380325032733463,
-          "oiFrom": "2026-12-09T03:05:44Z",
-          "oiTo": "2026-12-10T03:04:00Z",
+          "oi": 44898.4488200001,
+          "notional": 2194815772.1168847,
+          "funding": 0.00073078,
+          "notionalChange": 0.0267012178457815,
+          "oiFrom": "2026-12-09T03:48:54Z",
+          "oiTo": "2026-12-10T03:47:10Z",
           "funding24h": 0.008747920000000001,
           "priceChange": 4.030028497299143,
           "hourEnd": "2026-12-10T03:00:00Z",
-          "longLiq": 52037308.69516997,
+          "longLiq": 50910192.864299975,
           "shortLiq": 78546091.80882007,
-          "liqFrom": "2026-12-09T03:05:35Z",
-          "liqTo": "2026-12-10T03:04:05Z"
+          "liqFrom": "2026-12-09T03:48:49Z",
+          "liqTo": "2026-12-10T03:47:19Z"
         },
         {
           "asset": "ETH",
-          "oi": 742548.4410000001,
-          "notional": 1100382534.7179003,
-          "funding": -0.00055463,
-          "notionalChange": 3.550252762202022,
-          "oiFrom": "2026-12-09T03:05:44Z",
-          "oiTo": "2026-12-10T03:04:00Z",
+          "oi": 741092.9836000003,
+          "notional": 1096817615.7280004,
+          "funding": -8.377e-05,
+          "notionalChange": 3.325237261915581,
+          "oiFrom": "2026-12-09T03:48:54Z",
+          "oiTo": "2026-12-10T03:47:10Z",
           "funding24h": -0.007183800000000001,
           "priceChange": 4.797282954786675,
           "hourEnd": "2026-12-10T03:00:00Z",
-          "longLiq": 1908880.4001700007,
+          "longLiq": 1295577.3857200001,
           "shortLiq": 3174372.44142,
-          "liqFrom": "2026-12-09T03:05:35Z",
-          "liqTo": "2026-12-10T03:04:05Z"
+          "liqFrom": "2026-12-09T03:48:49Z",
+          "liqTo": "2026-12-10T03:47:19Z"
         },
         {
           "asset": "SOL",
-          "oi": 4210818.660000003,
-          "notional": 257041003.46238017,
-          "funding": 0.0004264,
-          "notionalChange": 3.725813656057575,
-          "oiFrom": "2026-12-09T03:05:44Z",
-          "oiTo": "2026-12-10T03:04:00Z",
+          "oi": 4201888.440000001,
+          "notional": 255640791.74538007,
+          "funding": 0.00065102,
+          "notionalChange": 3.6157802498596237,
+          "oiFrom": "2026-12-09T03:48:54Z",
+          "oiTo": "2026-12-10T03:47:10Z",
           "funding24h": -0.00966318,
           "priceChange": 3.374705792708732,
           "hourEnd": "2026-12-10T03:00:00Z",
-          "longLiq": 552529.2643499998,
+          "longLiq": 543682.9100999999,
           "shortLiq": 1221123.94066,
-          "liqFrom": "2026-12-09T03:05:35Z",
-          "liqTo": "2026-12-10T03:04:05Z"
+          "liqFrom": "2026-12-09T03:48:49Z",
+          "liqTo": "2026-12-10T03:47:19Z"
         },
         {
           "asset": "HYPE",
-          "oi": 18560478.00000001,
-          "notional": 1164280224.4620006,
+          "oi": 18549357.459999993,
+          "notional": 1167225737.9134836,
           "funding": 0.00125,
-          "notionalChange": 6.670923431324582,
-          "oiFrom": "2026-12-09T03:05:44Z",
-          "oiTo": "2026-12-10T03:04:00Z",
+          "notionalChange": 6.875848809088048,
+          "oiFrom": "2026-12-09T03:48:54Z",
+          "oiTo": "2026-12-10T03:47:10Z",
           "funding24h": 0.02142037,
           "priceChange": 7.180259420240254,
           "hourEnd": "2026-12-10T03:00:00Z",
           "longLiq": 5854.8117600000005,
           "shortLiq": 236136.44276999997,
-          "liqFrom": "2026-12-09T03:05:35Z",
-          "liqTo": "2026-12-10T03:04:05Z"
+          "liqFrom": "2026-12-09T03:48:49Z",
+          "liqTo": "2026-12-10T03:47:19Z"
         }
       ],
       "source": {
         "label": "Hyperliquid / Ironflow",
-        "executedAt": "2026-12-10T03:04:48Z",
+        "executedAt": "2026-12-10T03:47:57Z",
         "links": [
           {
             "label": "Hyperliquid 永续 API",
@@ -4861,7 +4861,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-10T03:04:46Z",
+        "executedAt": "2026-12-10T03:47:55Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4875,7 +4875,7 @@
         "evidenceFlow": [
           {
             "title": "取得数据与核对口径",
-            "detail": "Farside 摘录核对于 北京时间 2026-12-10 11:04 核对（经 Farside 原表索引、SoSoValue/BlockBeats 交叉核验）；美东 12月9日 BTC 部分披露暂计 +116.2M（FBTC +130.1M / BITB -6.2M / GBTC -3.5M / BTC -4.2M，IBIT 等待披露；BlockBeats 口径暂计 +119.7M）、ETH 部分披露暂计 0.0M（ETHA/ETHB/FETH 待披露）；12月8日 BTC 完整 +418.2M（FBTC +298.2M / IBIT +135.9M / BITB -1.8M / GBTC -11.0M / BTC -3.1M，其余 0）、ETH 完整 -10.3M（ETHA +52.0M / FETH -39.7M / ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M，ETHB/EZET 等 0）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月3日 ETH 补齐 EZET=0.0 确认完整 -155.3M，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+            "detail": "Farside 摘录核对于 北京时间 2026-12-10 11:48 核对（经 Farside 原表索引、SoSoValue/BlockBeats 交叉核验）；美东 12月9日 BTC 部分披露暂计 +116.2M（FBTC +130.1M / BITB -6.2M / HODL -3.5M / BTC -4.2M，IBIT/BRRR 待披露）、ETH 部分披露暂计 -13.8M（FETH -13.8M，ETHA/ETHB 待披露）；12月8日 BTC 完整 +418.2M（FBTC +298.2M / IBIT +135.9M / BITB -1.8M / GBTC -11.0M / BTC -3.1M，其余 0）、ETH 完整 -10.3M（ETHA +52.0M / FETH -39.7M / ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M，ETHB/EZET 等 0）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月3日 ETH 补齐 EZET=0.0 确认完整 -155.3M，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
           }
         ],
         "metricDefinitions": []
@@ -7210,12 +7210,12 @@
           "flow": null,
           "price": 1510.08,
           "status": "部分披露",
-          "provisionalFlow": 0.0
+          "provisionalFlow": -13.8
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-10T03:04:46Z",
+        "executedAt": "2026-12-10T03:47:55Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7229,7 +7229,7 @@
         "evidenceFlow": [
           {
             "title": "取得数据与核对口径",
-            "detail": "Farside 摘录核对于 北京时间 2026-12-10 11:04 核对（经 Farside 原表索引、SoSoValue/BlockBeats 交叉核验）；美东 12月9日 BTC 部分披露暂计 +116.2M（FBTC +130.1M / BITB -6.2M / GBTC -3.5M / BTC -4.2M，IBIT 等待披露；BlockBeats 口径暂计 +119.7M）、ETH 部分披露暂计 0.0M（ETHA/ETHB/FETH 待披露）；12月8日 BTC 完整 +418.2M（FBTC +298.2M / IBIT +135.9M / BITB -1.8M / GBTC -11.0M / BTC -3.1M，其余 0）、ETH 完整 -10.3M（ETHA +52.0M / FETH -39.7M / ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M，ETHB/EZET 等 0）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月3日 ETH 补齐 EZET=0.0 确认完整 -155.3M，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+            "detail": "Farside 摘录核对于 北京时间 2026-12-10 11:48 核对（经 Farside 原表索引、SoSoValue/BlockBeats 交叉核验）；美东 12月9日 BTC 部分披露暂计 +116.2M（FBTC +130.1M / BITB -6.2M / HODL -3.5M / BTC -4.2M，IBIT/BRRR 待披露）、ETH 部分披露暂计 -13.8M（FETH -13.8M，ETHA/ETHB 待披露）；12月8日 BTC 完整 +418.2M（FBTC +298.2M / IBIT +135.9M / BITB -1.8M / GBTC -11.0M / BTC -3.1M，其余 0）、ETH 完整 -10.3M（ETHA +52.0M / FETH -39.7M / ETHW -1.5M / QETH -1.1M / ETHE -2.9M / ETH -17.1M，ETHB/EZET 等 0）；12月7日 BTC 完整 +214.0M、ETH 完整 -33.6M；12月3日 ETH 补齐 EZET=0.0 确认完整 -155.3M，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
           }
         ],
         "metricDefinitions": []
@@ -9795,7 +9795,7 @@
       ],
       "source": {
         "label": "DefiLlama / Coinbase Exchange",
-        "executedAt": "2026-12-10T03:04:48Z",
+        "executedAt": "2026-12-10T03:47:56Z",
         "links": [
           {
             "label": "DefiLlama Stablecoins",
@@ -13493,7 +13493,7 @@
       ],
       "source": {
         "label": "FRED / Yahoo Finance / CNBC",
-        "executedAt": "2026-12-10T03:04:56Z",
+        "executedAt": "2026-12-10T03:48:04Z",
         "links": [
           {
             "label": "DGS2",
@@ -13986,7 +13986,7 @@
       ],
       "source": {
         "label": "FRED H.4.1",
-        "executedAt": "2026-12-10T03:04:49Z",
+        "executedAt": "2026-12-10T03:47:57Z",
         "links": [
           {
             "label": "WALCL",
@@ -19134,7 +19134,7 @@
       ],
       "source": {
         "label": "Coin Metrics Community API",
-        "executedAt": "2026-12-10T03:04:50Z",
+        "executedAt": "2026-12-10T03:47:57Z",
         "links": [
           {
             "label": "Coin Metrics Exchange Supply",
@@ -22305,7 +22305,7 @@
       ],
       "source": {
         "label": "CoinMarketCap · All Exchanges",
-        "executedAt": "2026-12-10T03:04:48Z",
+        "executedAt": "2026-12-10T03:47:57Z",
         "links": [
           {
             "label": "CMC 历史清算",
@@ -23031,7 +23031,7 @@
       ],
       "source": {
         "label": "Coin Metrics / MacroMicro / Coinbase",
-        "executedAt": "2026-12-10T03:04:49Z",
+        "executedAt": "2026-12-10T03:47:57Z",
         "links": [
           {
             "label": "Coin Metrics HashRate",
@@ -26300,7 +26300,7 @@
       ],
       "source": {
         "label": "Binance / Coinbase",
-        "executedAt": "2026-12-10T03:05:06Z",
+        "executedAt": "2026-12-10T03:48:10Z",
         "links": [
           {
             "label": "Binance Public Data",
@@ -27132,7 +27132,7 @@
           "day": "2026-12-09",
           "price": 50401.9,
           "funding": -0.0037114919014500005,
-          "oiUsd": 1541983768.844975,
+          "oiUsd": 1539665128.1512854,
           "sampleTime": "2026-12-09T16:00:00Z",
           "oiSource": "OKX 日档"
         },
@@ -27942,7 +27942,7 @@
           "day": "2026-12-09",
           "price": 1509.37,
           "funding": 0.00278514064116,
-          "oiUsd": 973165442.9611228,
+          "oiUsd": 971357684.7771624,
           "sampleTime": "2026-12-09T16:00:00Z",
           "oiSource": "OKX 日档"
         },
@@ -28752,7 +28752,7 @@
           "day": "2026-12-09",
           "price": 62.33,
           "funding": 0.00155098486479,
-          "oiUsd": 146801312.43870008,
+          "oiUsd": 147438732.6448001,
           "sampleTime": "2026-12-09T16:00:00Z",
           "oiSource": "OKX 日档"
         },
@@ -29562,14 +29562,14 @@
           "day": "2026-12-09",
           "price": 64.364,
           "funding": 0.0201576500528,
-          "oiUsd": 85087158.8076,
+          "oiUsd": 85415663.5492,
           "sampleTime": "2026-12-09T16:00:00Z",
           "oiSource": "OKX 日档"
         }
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-10T03:05:06Z",
+        "executedAt": "2026-12-10T03:48:10Z",
         "links": [
           {
             "label": "OKX API",
@@ -30384,9 +30384,9 @@
           "day": "2026-12-08",
           "price": 47304.0,
           "funding": 0.02533005,
-          "oiUsd": 2201487907.19074,
-          "sampleTime": "2026-12-09T00:00:00Z",
-          "oiSource": "Ironflow 小时末"
+          "oiUsd": 2200000000.0,
+          "sampleTime": null,
+          "oiSource": "Blockmetric（页面取整）"
         },
         {
           "asset": "BTC",
@@ -32830,7 +32830,7 @@
       ],
       "source": {
         "label": "Hyperliquid / Ironflow / Blockmetric",
-        "executedAt": "2026-12-10T03:05:06Z",
+        "executedAt": "2026-12-10T03:48:10Z",
         "links": [
           {
             "label": "Ironflow Open Interest",
@@ -32891,7 +32891,7 @@
       ],
       "source": {
         "label": "Binance USDⓈ-M",
-        "executedAt": "2026-12-10T03:04:50Z",
+        "executedAt": "2026-12-10T03:47:58Z",
         "links": [
           {
             "label": "Binance USDⓈ-M",
@@ -37620,7 +37620,7 @@
       ],
       "source": {
         "label": "Binance USDⓈ-M",
-        "executedAt": "2026-12-10T03:04:50Z",
+        "executedAt": "2026-12-10T03:47:58Z",
         "links": [
           {
             "label": "Binance USDⓈ-M",
@@ -37646,8 +37646,8 @@
           "asset": "BTC",
           "hourEnd": "2026-12-10T03:00:00Z",
           "oiTo": "2026-12-10T03:00:00Z",
-          "notional": 1541983768.844975,
-          "notionalChange": 6.630610749944665,
+          "notional": 1540207875.2561257,
+          "notionalChange": 6.507804906049319,
           "priceChange": 4.019780920982674,
           "funding24h": -0.006681643119550001
         },
@@ -37655,8 +37655,8 @@
           "asset": "ETH",
           "hourEnd": "2026-12-10T03:00:00Z",
           "oiTo": "2026-12-10T03:00:00Z",
-          "notional": 973165442.9611228,
-          "notionalChange": 2.932048107614049,
+          "notional": 971357684.7771624,
+          "notionalChange": 2.7408408943861096,
           "priceChange": 4.79235939158118,
           "funding24h": -0.005866814054009999
         },
@@ -37664,8 +37664,8 @@
           "asset": "SOL",
           "hourEnd": "2026-12-10T03:00:00Z",
           "oiTo": "2026-12-10T03:00:00Z",
-          "notional": 146801312.43870008,
-          "notionalChange": -4.4462629127241975,
+          "notional": 147528511.90660006,
+          "notionalChange": -3.972925000335048,
           "priceChange": 3.387533875338744,
           "funding24h": -0.0080646793349
         },
@@ -37673,15 +37673,15 @@
           "asset": "HYPE",
           "hourEnd": "2026-12-10T03:00:00Z",
           "oiTo": "2026-12-10T03:00:00Z",
-          "notional": 85087158.8076,
-          "notionalChange": 5.418292509135814,
+          "notional": 85415663.5492,
+          "notionalChange": 5.82529174880877,
           "priceChange": 7.101816067580957,
           "funding24h": 0.0201576500528
         }
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-10T03:04:49Z",
+        "executedAt": "2026-12-10T03:47:58Z",
         "links": [
           {
             "label": "OKX",
@@ -38872,7 +38872,7 @@
           "asset": "BTC",
           "hour": "2026-12-10T03:00:00Z",
           "price": 48904.9,
-          "oiUsd": 1541983768.844975,
+          "oiUsd": 1540207875.2561257,
           "funding": null
         },
         {
@@ -40048,7 +40048,7 @@
           "asset": "ETH",
           "hour": "2026-12-10T03:00:00Z",
           "price": 1481.24,
-          "oiUsd": 973165442.9611228,
+          "oiUsd": 971357684.7771624,
           "funding": null
         },
         {
@@ -41224,7 +41224,7 @@
           "asset": "SOL",
           "hour": "2026-12-10T03:00:00Z",
           "price": 61.04,
-          "oiUsd": 146801312.43870008,
+          "oiUsd": 147528511.90660006,
           "funding": null
         },
         {
@@ -42400,13 +42400,13 @@
           "asset": "HYPE",
           "hour": "2026-12-10T03:00:00Z",
           "price": 62.631,
-          "oiUsd": 85087158.8076,
+          "oiUsd": 85415663.5492,
           "funding": null
         }
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-10T03:04:49Z",
+        "executedAt": "2026-12-10T03:47:58Z",
         "links": [
           {
             "label": "OKX",
@@ -48475,7 +48475,7 @@
       ],
       "source": {
         "label": "Hyperliquid / Ironflow",
-        "executedAt": "2026-12-10T03:04:50Z",
+        "executedAt": "2026-12-10T03:47:58Z",
         "links": [
           {
             "label": "Hyperliquid 永续 API",
@@ -49400,7 +49400,7 @@
       ],
       "source": {
         "label": "Silicon Data / Ornn OCPI",
-        "executedAt": "2026-12-10T03:05:06Z",
+        "executedAt": "2026-12-10T03:48:10Z",
         "links": [
           {
             "label": "Silicon Data Index",
