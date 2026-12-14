@@ -1,117 +1,2513 @@
 {
   "surface": "dashboard",
   "title": "流动性日报看板 · 2026-12-14",
-  "generatedAt": "2026-12-14T03:01:21Z",
+  "generatedAt": "2026-12-14T03:02:09Z",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [],
   "queries": {
     "spot": {
-      "rows": [],
+      "rows": [
+        {
+          "cutoff": "2026-12-14T03:00:00Z",
+          "coinbase": 47648.98,
+          "binance": 47688.38,
+          "premium": -0.0826197073584802,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-14T02:00:00Z",
+          "coinbase": 47125.94,
+          "binance": 47160.76,
+          "premium": -0.07383256758372851,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-14T01:00:00Z",
+          "coinbase": 47695.7,
+          "binance": 47719.93,
+          "premium": -0.050775430726742475,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-14T00:00:00Z",
+          "coinbase": 47568.4,
+          "binance": 47601.21,
+          "premium": -0.06892681929724055,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-13T23:00:00Z",
+          "coinbase": 47813.84,
+          "binance": 47843.57,
+          "premium": -0.06214001170899245,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T22:00:00Z",
+          "coinbase": 47870.05,
+          "binance": 47903.6,
+          "premium": -0.07003648995065088,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T21:00:00Z",
+          "coinbase": 47916.58,
+          "binance": 47951.85,
+          "premium": -0.07355294946910286,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T20:00:00Z",
+          "coinbase": 47943.55,
+          "binance": 47974.74,
+          "premium": -0.0650133799578695,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T19:00:00Z",
+          "coinbase": 47952.3,
+          "binance": 47983.24,
+          "premium": -0.06448084789605704,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T18:00:00Z",
+          "coinbase": 47974.4,
+          "binance": 48004.7,
+          "premium": -0.0631188196155793,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T17:00:00Z",
+          "coinbase": 47631.39,
+          "binance": 47664.16,
+          "premium": -0.06875186723105998,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T16:00:00Z",
+          "coinbase": 47828.94,
+          "binance": 47861.15,
+          "premium": -0.06729884258944885,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T15:00:00Z",
+          "coinbase": 47944.89,
+          "binance": 47976.36,
+          "premium": -0.06559480544168003,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T14:00:00Z",
+          "coinbase": 47864.61,
+          "binance": 47883.74,
+          "premium": -0.03995093115115904,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T13:00:00Z",
+          "coinbase": 47739.27,
+          "binance": 47766.68,
+          "premium": -0.05738309633409733,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T12:00:00Z",
+          "coinbase": 47658.97,
+          "binance": 47682.11,
+          "premium": -0.04852973159115651,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T11:00:00Z",
+          "coinbase": 47664.32,
+          "binance": 47690.01,
+          "premium": -0.05386872428837822,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T10:00:00Z",
+          "coinbase": 48194.34,
+          "binance": 48210.84,
+          "premium": -0.03422466814517233,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T09:00:00Z",
+          "coinbase": 48221.54,
+          "binance": 48241.74,
+          "premium": -0.04187245319095041,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T08:00:00Z",
+          "coinbase": 48628.05,
+          "binance": 48656.86,
+          "premium": -0.05921056147067443,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T07:00:00Z",
+          "coinbase": 48337.57,
+          "binance": 48364.11,
+          "premium": -0.05487540244201744,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T06:00:00Z",
+          "coinbase": 48416.11,
+          "binance": 48437.21,
+          "premium": -0.043561551129802895,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T05:00:00Z",
+          "coinbase": 48083.37,
+          "binance": 48104.95,
+          "premium": -0.044860248269668716,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T04:00:00Z",
+          "coinbase": 47941.57,
+          "binance": 47964.49,
+          "premium": -0.04778535120460991,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T03:00:00Z",
+          "coinbase": 47925.2,
+          "binance": 47949.89,
+          "premium": -0.05149125472446339,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T02:00:00Z",
+          "coinbase": 47864.85,
+          "binance": 47885.56,
+          "premium": -0.04324894602882372,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T01:00:00Z",
+          "coinbase": 47722.61,
+          "binance": 47740.48,
+          "premium": -0.03743154656174383,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-13T00:00:00Z",
+          "coinbase": 47606.49,
+          "binance": 47625.38,
+          "premium": -0.03966372551778065,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-12T23:00:00Z",
+          "coinbase": 48026.69,
+          "binance": 48045.62,
+          "premium": -0.039400053532455195,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T22:00:00Z",
+          "coinbase": 47993.91,
+          "binance": 48007.11,
+          "premium": -0.027495927165788567,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T21:00:00Z",
+          "coinbase": 47799.81,
+          "binance": 47813.29,
+          "premium": -0.028192998222879035,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T20:00:00Z",
+          "coinbase": 47757.05,
+          "binance": 47781.7,
+          "premium": -0.05158878817622646,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T19:00:00Z",
+          "coinbase": 47652.78,
+          "binance": 47673.33,
+          "premium": -0.0431058623343492,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T18:00:00Z",
+          "coinbase": 47872.08,
+          "binance": 47893.87,
+          "premium": -0.04549642783095206,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T17:00:00Z",
+          "coinbase": 47967.07,
+          "binance": 47987.65,
+          "premium": -0.042886034219220985,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T16:00:00Z",
+          "coinbase": 48084.71,
+          "binance": 48098.46,
+          "premium": -0.028587193851944533,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T15:00:00Z",
+          "coinbase": 48003.9,
+          "binance": 48018.18,
+          "premium": -0.029738736453568212,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T14:00:00Z",
+          "coinbase": 47836.75,
+          "binance": 47849.65,
+          "premium": -0.026959444844424148,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T13:00:00Z",
+          "coinbase": 47730.6,
+          "binance": 47749.01,
+          "premium": -0.038555773198229656,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T12:00:00Z",
+          "coinbase": 47646.07,
+          "binance": 47667.97,
+          "premium": -0.04594279974582513,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T11:00:00Z",
+          "coinbase": 47693.71,
+          "binance": 47717.0,
+          "premium": -0.04880860070834294,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T10:00:00Z",
+          "coinbase": 47624.65,
+          "binance": 47645.78,
+          "premium": -0.044348103861454255,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T09:00:00Z",
+          "coinbase": 47544.22,
+          "binance": 47571.04,
+          "premium": -0.05637883889021556,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T08:00:00Z",
+          "coinbase": 47463.56,
+          "binance": 47491.45,
+          "premium": -0.058726360218523545,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T07:00:00Z",
+          "coinbase": 47557.3,
+          "binance": 47582.67,
+          "premium": -0.053317731014253716,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T06:00:00Z",
+          "coinbase": 47452.67,
+          "binance": 47476.56,
+          "premium": -0.05031956822482505,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T05:00:00Z",
+          "coinbase": 47552.13,
+          "binance": 47581.56,
+          "premium": -0.06185169212610936,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T04:00:00Z",
+          "coinbase": 47438.94,
+          "binance": 47467.89,
+          "premium": -0.06098859671243023,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T03:00:00Z",
+          "coinbase": 47376.28,
+          "binance": 47406.06,
+          "premium": -0.06281897293299633,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T02:00:00Z",
+          "coinbase": 47445.37,
+          "binance": 47473.68,
+          "premium": -0.05963304298297499,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T01:00:00Z",
+          "coinbase": 47156.32,
+          "binance": 47184.01,
+          "premium": -0.058685135070122275,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-12T00:00:00Z",
+          "coinbase": 46934.52,
+          "binance": 46962.88,
+          "premium": -0.060388119297624,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-11T23:00:00Z",
+          "coinbase": 46751.01,
+          "binance": 46778.48,
+          "premium": -0.058723584007004934,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T22:00:00Z",
+          "coinbase": 46699.5,
+          "binance": 46733.65,
+          "premium": -0.07307368459343536,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T21:00:00Z",
+          "coinbase": 46476.25,
+          "binance": 46523.07,
+          "premium": -0.10063824248915645,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T20:00:00Z",
+          "coinbase": 46610.87,
+          "binance": 46649.71,
+          "premium": -0.08325882411702024,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T19:00:00Z",
+          "coinbase": 46772.82,
+          "binance": 46811.36,
+          "premium": -0.08233044286685967,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T18:00:00Z",
+          "coinbase": 46945.55,
+          "binance": 46988.05,
+          "premium": -0.0904485289344844,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T17:00:00Z",
+          "coinbase": 46710.17,
+          "binance": 46743.4,
+          "premium": -0.07109025017435616,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T16:00:00Z",
+          "coinbase": 46680.59,
+          "binance": 46707.93,
+          "premium": -0.05853395772409525,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T15:00:00Z",
+          "coinbase": 45686.4,
+          "binance": 45721.52,
+          "premium": -0.07681284436737887,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T14:00:00Z",
+          "coinbase": 46556.2,
+          "binance": 46583.18,
+          "premium": -0.05791790083888648,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T13:00:00Z",
+          "coinbase": 46727.4,
+          "binance": 46755.92,
+          "premium": -0.060997623402555226,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T12:00:00Z",
+          "coinbase": 46914.09,
+          "binance": 46946.51,
+          "premium": -0.06905731650765946,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T11:00:00Z",
+          "coinbase": 46804.05,
+          "binance": 46843.1,
+          "premium": -0.08336339823794753,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T10:00:00Z",
+          "coinbase": 46825.98,
+          "binance": 46865.01,
+          "premium": -0.08328174900634823,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T09:00:00Z",
+          "coinbase": 46478.24,
+          "binance": 46515.2,
+          "premium": -0.07945789763346175,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T08:00:00Z",
+          "coinbase": 46258.54,
+          "binance": 46304.68,
+          "premium": -0.09964435560293258,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T07:00:00Z",
+          "coinbase": 46809.59,
+          "binance": 46849.13,
+          "premium": -0.08439857901310013,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T06:00:00Z",
+          "coinbase": 46577.78,
+          "binance": 46614.82,
+          "premium": -0.07945970830735805,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T05:00:00Z",
+          "coinbase": 46656.32,
+          "binance": 46692.68,
+          "premium": -0.07787087826186032,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T04:00:00Z",
+          "coinbase": 46608.68,
+          "binance": 46646.38,
+          "premium": -0.08082084826303777,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T03:00:00Z",
+          "coinbase": 46702.99,
+          "binance": 46755.6,
+          "premium": -0.11252128087330715,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T02:00:00Z",
+          "coinbase": 47220.21,
+          "binance": 47252.37,
+          "premium": -0.06806007825639222,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T01:00:00Z",
+          "coinbase": 47318.03,
+          "binance": 47352.51,
+          "premium": -0.07281556986102743,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-11T00:00:00Z",
+          "coinbase": 46884.03,
+          "binance": 46920.25,
+          "premium": -0.07719481460563403,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-10T23:00:00Z",
+          "coinbase": 46931.83,
+          "binance": 46972.14,
+          "premium": -0.08581682674027626,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T22:00:00Z",
+          "coinbase": 47328.76,
+          "binance": 47358.46,
+          "premium": -0.06271318788659935,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T21:00:00Z",
+          "coinbase": 47304.84,
+          "binance": 47336.85,
+          "premium": -0.06762173655407996,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T20:00:00Z",
+          "coinbase": 47456.62,
+          "binance": 47495.26,
+          "premium": -0.08135548684226594,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T19:00:00Z",
+          "coinbase": 47392.89,
+          "binance": 47430.58,
+          "premium": -0.0794635022384293,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T18:00:00Z",
+          "coinbase": 47469.78,
+          "binance": 47506.5,
+          "premium": -0.07729468599033816,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T17:00:00Z",
+          "coinbase": 47551.58,
+          "binance": 47585.71,
+          "premium": -0.07172321270398194,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T16:00:00Z",
+          "coinbase": 47203.71,
+          "binance": 47240.03,
+          "premium": -0.0768839477875014,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T15:00:00Z",
+          "coinbase": 47855.95,
+          "binance": 47881.34,
+          "premium": -0.05302692029922304,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T14:00:00Z",
+          "coinbase": 48119.2,
+          "binance": 48149.79,
+          "premium": -0.06353091051902822,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T13:00:00Z",
+          "coinbase": 48214.33,
+          "binance": 48242.28,
+          "premium": -0.05793673101685907,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T12:00:00Z",
+          "coinbase": 48217.3,
+          "binance": 48240.18,
+          "premium": -0.04742934209615304,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T11:00:00Z",
+          "coinbase": 47893.65,
+          "binance": 47917.95,
+          "premium": -0.05071168528703753,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T10:00:00Z",
+          "coinbase": 47755.17,
+          "binance": 47785.85,
+          "premium": -0.0642031061496238,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T09:00:00Z",
+          "coinbase": 47604.22,
+          "binance": 47625.01,
+          "premium": -0.043653534140990206,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T08:00:00Z",
+          "coinbase": 48454.57,
+          "binance": 48477.46,
+          "premium": -0.04721782040560706,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T07:00:00Z",
+          "coinbase": 48813.07,
+          "binance": 48840.14,
+          "premium": -0.05542572154789073,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T06:00:00Z",
+          "coinbase": 48637.74,
+          "binance": 48662.41,
+          "premium": -0.05069621500455896,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T05:00:00Z",
+          "coinbase": 48788.23,
+          "binance": 48816.04,
+          "premium": -0.05696897986809254,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T04:00:00Z",
+          "coinbase": 48871.89,
+          "binance": 48896.06,
+          "premium": -0.049431385678109854,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T03:00:00Z",
+          "coinbase": 48910.56,
+          "binance": 48930.19,
+          "premium": -0.040118380901443464,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T02:00:00Z",
+          "coinbase": 48856.07,
+          "binance": 48863.8,
+          "premium": -0.01581948190685129,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T01:00:00Z",
+          "coinbase": 49722.99,
+          "binance": 49729.13,
+          "premium": -0.012346888031220332,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-10T00:00:00Z",
+          "coinbase": 50438.99,
+          "binance": 50433.05,
+          "premium": 0.011777990821495032,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-09T23:00:00Z",
+          "coinbase": 50368.99,
+          "binance": 50366.9,
+          "premium": 0.004149550597713975,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T22:00:00Z",
+          "coinbase": 49999.02,
+          "binance": 50013.64,
+          "premium": -0.02923202550344266,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T21:00:00Z",
+          "coinbase": 50135.27,
+          "binance": 50153.78,
+          "premium": -0.03690649039813151,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T20:00:00Z",
+          "coinbase": 49916.59,
+          "binance": 49916.86,
+          "premium": -0.0005408994075348489,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T19:00:00Z",
+          "coinbase": 50912.6,
+          "binance": 50919.22,
+          "premium": -0.01300098469693762,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T18:00:00Z",
+          "coinbase": 50798.42,
+          "binance": 50794.9,
+          "premium": 0.006929829569504025,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T17:00:00Z",
+          "coinbase": 50681.67,
+          "binance": 50686.7,
+          "premium": -0.00992370779711443,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T16:00:00Z",
+          "coinbase": 50565.82,
+          "binance": 50577.87,
+          "premium": -0.02382464900162858,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T15:00:00Z",
+          "coinbase": 50567.83,
+          "binance": 50576.48,
+          "premium": -0.017102811425389827,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T14:00:00Z",
+          "coinbase": 49592.68,
+          "binance": 49609.62,
+          "premium": -0.03414660301772116,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T13:00:00Z",
+          "coinbase": 49612.25,
+          "binance": 49619.82,
+          "premium": -0.015256000525596424,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T12:00:00Z",
+          "coinbase": 48574.83,
+          "binance": 48582.57,
+          "premium": -0.0159316396806509,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T11:00:00Z",
+          "coinbase": 48539.56,
+          "binance": 48575.02,
+          "premium": -0.0730004846112261,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T10:00:00Z",
+          "coinbase": 48153.58,
+          "binance": 48180.72,
+          "premium": -0.0563295857762192,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T09:00:00Z",
+          "coinbase": 48505.55,
+          "binance": 48533.82,
+          "premium": -0.0582480422929825,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T08:00:00Z",
+          "coinbase": 48228.58,
+          "binance": 48267.71,
+          "premium": -0.08106868960636417,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T07:00:00Z",
+          "coinbase": 47581.59,
+          "binance": 47618.66,
+          "premium": -0.07784763367973815,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T06:00:00Z",
+          "coinbase": 47520.53,
+          "binance": 47566.76,
+          "premium": -0.09718971819817032,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T05:00:00Z",
+          "coinbase": 47520.95,
+          "binance": 47557.98,
+          "premium": -0.0778628528797901,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T04:00:00Z",
+          "coinbase": 47403.63,
+          "binance": 47441.34,
+          "premium": -0.07948763673201474,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T03:00:00Z",
+          "coinbase": 46992.71,
+          "binance": 47035.1,
+          "premium": -0.0901241838541855,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T02:00:00Z",
+          "coinbase": 47687.34,
+          "binance": 47724.78,
+          "premium": -0.07844981160730338,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T01:00:00Z",
+          "coinbase": 47330.91,
+          "binance": 47370.88,
+          "premium": -0.08437673102125187,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-09T00:00:00Z",
+          "coinbase": 47283.62,
+          "binance": 47328.08,
+          "premium": -0.09394000348207661,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-08T23:00:00Z",
+          "coinbase": 47526.55,
+          "binance": 47564.25,
+          "premium": -0.07926120983722018,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T22:00:00Z",
+          "coinbase": 47402.01,
+          "binance": 47447.59,
+          "premium": -0.09606388859792457,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T21:00:00Z",
+          "coinbase": 47464.6,
+          "binance": 47505.28,
+          "premium": -0.08563258652511889,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T20:00:00Z",
+          "coinbase": 47655.25,
+          "binance": 47684.17,
+          "premium": -0.06064905816752184,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T19:00:00Z",
+          "coinbase": 47592.59,
+          "binance": 47629.88,
+          "premium": -0.078291190320026,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T18:00:00Z",
+          "coinbase": 46883.93,
+          "binance": 46924.12,
+          "premium": -0.08564891573885669,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T17:00:00Z",
+          "coinbase": 46241.32,
+          "binance": 46286.42,
+          "premium": -0.09743678599468267,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T16:00:00Z",
+          "coinbase": 46336.23,
+          "binance": 46371.88,
+          "premium": -0.07687848756617156,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T15:00:00Z",
+          "coinbase": 46664.83,
+          "binance": 46694.41,
+          "premium": -0.06334805386768995,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T14:00:00Z",
+          "coinbase": 47616.67,
+          "binance": 47633.11,
+          "premium": -0.03451380772744001,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T13:00:00Z",
+          "coinbase": 47611.81,
+          "binance": 47632.37,
+          "premium": -0.04316392402897441,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T12:00:00Z",
+          "coinbase": 47851.51,
+          "binance": 47874.96,
+          "premium": -0.04898176416230948,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T11:00:00Z",
+          "coinbase": 47544.46,
+          "binance": 47568.59,
+          "premium": -0.05072675057217378,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T10:00:00Z",
+          "coinbase": 47507.89,
+          "binance": 47528.21,
+          "premium": -0.042753556256379104,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T09:00:00Z",
+          "coinbase": 47777.13,
+          "binance": 47803.28,
+          "premium": -0.05470335926739755,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T08:00:00Z",
+          "coinbase": 47582.31,
+          "binance": 47614.38,
+          "premium": -0.06735360200006804,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T07:00:00Z",
+          "coinbase": 47574.4,
+          "binance": 47606.1,
+          "premium": -0.06658810530583266,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T06:00:00Z",
+          "coinbase": 47519.07,
+          "binance": 47556.2,
+          "premium": -0.07807604476387937,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T05:00:00Z",
+          "coinbase": 47278.57,
+          "binance": 47311.64,
+          "premium": -0.06989823223206805,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T04:00:00Z",
+          "coinbase": 47023.67,
+          "binance": 47060.99,
+          "premium": -0.07930134916413785,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T03:00:00Z",
+          "coinbase": 46821.86,
+          "binance": 46831.35,
+          "premium": -0.0202642033595017,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T02:00:00Z",
+          "coinbase": 46845.2,
+          "binance": 46882.99,
+          "premium": -0.08060492728812732,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T01:00:00Z",
+          "coinbase": 46928.7,
+          "binance": 46956.55,
+          "premium": -0.05931014948926188,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-08T00:00:00Z",
+          "coinbase": 47399.07,
+          "binance": 47428.06,
+          "premium": -0.06112415308574713,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-07T23:00:00Z",
+          "coinbase": 47668.15,
+          "binance": 47696.31,
+          "premium": -0.05904020667426893,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T22:00:00Z",
+          "coinbase": 47669.11,
+          "binance": 47688.08,
+          "premium": -0.039779332696975846,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T21:00:00Z",
+          "coinbase": 47655.97,
+          "binance": 47672.08,
+          "premium": -0.03379336500526094,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T20:00:00Z",
+          "coinbase": 47658.59,
+          "binance": 47653.34,
+          "premium": 0.01101706616996836,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T19:00:00Z",
+          "coinbase": 47445.83,
+          "binance": 47469.88,
+          "premium": -0.05066370506940401,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T18:00:00Z",
+          "coinbase": 47302.53,
+          "binance": 47316.73,
+          "premium": -0.03001052693201749,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T17:00:00Z",
+          "coinbase": 47464.69,
+          "binance": 47466.1,
+          "premium": -0.0029705410808977353,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T16:00:00Z",
+          "coinbase": 47606.07,
+          "binance": 47614.25,
+          "premium": -0.01717973085788393,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T15:00:00Z",
+          "coinbase": 46502.83,
+          "binance": 46528.33,
+          "premium": -0.05480531968372817,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T14:00:00Z",
+          "coinbase": 46590.8,
+          "binance": 46619.14,
+          "premium": -0.0607904821925072,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T13:00:00Z",
+          "coinbase": 46848.81,
+          "binance": 46883.28,
+          "premium": -0.07352301289500222,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T12:00:00Z",
+          "coinbase": 47566.51,
+          "binance": 47599.32,
+          "premium": -0.06892955613651623,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T11:00:00Z",
+          "coinbase": 47581.22,
+          "binance": 47611.46,
+          "premium": -0.06351412033993496,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T10:00:00Z",
+          "coinbase": 48064.82,
+          "binance": 48091.56,
+          "premium": -0.055602271999494295,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T09:00:00Z",
+          "coinbase": 48554.34,
+          "binance": 48578.07,
+          "premium": -0.04884920294280938,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T08:00:00Z",
+          "coinbase": 47846.62,
+          "binance": 47879.16,
+          "premium": -0.06796276292232362,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T07:00:00Z",
+          "coinbase": 48086.02,
+          "binance": 48118.4,
+          "premium": -0.06729234554764914,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T06:00:00Z",
+          "coinbase": 47810.84,
+          "binance": 47833.78,
+          "premium": -0.04795774032493355,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T05:00:00Z",
+          "coinbase": 47491.56,
+          "binance": 47517.21,
+          "premium": -0.05398044203352848,
+          "daily": false
+        },
+        {
+          "cutoff": "2026-12-07T04:00:00Z",
+          "coinbase": 47171.22,
+          "binance": 47201.6,
+          "premium": -0.06436222500932172,
+          "daily": false
+        }
+      ],
       "source": {
-        "label": "spot",
-        "executedAt": "2026-12-14T03:01:01Z",
-        "links": []
-      },
-      "error": "数据源未能返回可校验的数据"
+        "label": "Coinbase Exchange / Binance Spot",
+        "executedAt": "2026-12-14T03:01:48Z",
+        "links": [
+          {
+            "label": "Coinbase BTC-USD",
+            "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+          },
+          {
+            "label": "Binance Spot",
+            "url": "https://api.binance.com/api/v3/klines"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "取得数据与核对口径",
+            "detail": "Coinbase GET {\"granularity\": 3600, \"start\": \"2026-12-07T03:00:00Z\", \"end\": \"2026-12-14T03:00:00Z\"}；Binance GET {\"symbol\": \"BTCUSDT\", \"interval\": \"1h\", \"startTime\": 1796612400000, \"endTime\": 1797217199999, \"limit\": 168}。按 UTC 开盘时间配对，显示收盘时点。仅取已结束的 K 线，缺一边时溢价留空。"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Coinbase 溢价率",
+            "definition": "(Coinbase BTC/USD ÷ Binance BTC/USDT − 1) × 100%。USD 与 USDT 按报价数值直接比较，包含 USDT 汇率偏差。"
+          }
+        ]
+      }
     },
     "spot_daily": {
-      "rows": [],
+      "rows": [
+        {
+          "cutoff": "2026-12-14T00:00:00Z",
+          "coinbase": 47568.4,
+          "binance": 47601.21,
+          "premium": -0.06892681929724055,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-13T00:00:00Z",
+          "coinbase": 47606.49,
+          "binance": 47625.38,
+          "premium": -0.03966372551778065,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-12T00:00:00Z",
+          "coinbase": 46934.52,
+          "binance": 46962.88,
+          "premium": -0.060388119297624,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-11T00:00:00Z",
+          "coinbase": 46884.03,
+          "binance": 46920.25,
+          "premium": -0.07719481460563403,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-10T00:00:00Z",
+          "coinbase": 50438.99,
+          "binance": 50433.05,
+          "premium": 0.011777990821495032,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-09T00:00:00Z",
+          "coinbase": 47283.62,
+          "binance": 47328.08,
+          "premium": -0.09394000348207661,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-08T00:00:00Z",
+          "coinbase": 47399.07,
+          "binance": 47428.06,
+          "premium": -0.06112415308574713,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-07T00:00:00Z",
+          "coinbase": 46390.51,
+          "binance": 46428.74,
+          "premium": -0.08234123949949966,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-06T00:00:00Z",
+          "coinbase": 43021.46,
+          "binance": 43078.71,
+          "premium": -0.13289627289210842,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-05T00:00:00Z",
+          "coinbase": 45429.12,
+          "binance": 45500.0,
+          "premium": -0.15578021978021978,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-04T00:00:00Z",
+          "coinbase": 52752.73,
+          "binance": 52853.16,
+          "premium": -0.19001702074199536,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-03T00:00:00Z",
+          "coinbase": 58856.59,
+          "binance": 58934.83,
+          "premium": -0.13275680951315208,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-02T00:00:00Z",
+          "coinbase": 59626.54,
+          "binance": 59696.32,
+          "premium": -0.11689162749060579,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-12-01T00:00:00Z",
+          "coinbase": 59539.5,
+          "binance": 59612.76,
+          "premium": -0.12289315240562591,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-30T00:00:00Z",
+          "coinbase": 59938.8,
+          "binance": 60013.02,
+          "premium": -0.12367316292364557,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-29T00:00:00Z",
+          "coinbase": 59315.85,
+          "binance": 59373.34,
+          "premium": -0.09682797026409497,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-28T00:00:00Z",
+          "coinbase": 59858.49,
+          "binance": 59923.1,
+          "premium": -0.10782152458734612,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-27T00:00:00Z",
+          "coinbase": 60495.57,
+          "binance": 60577.18,
+          "premium": -0.1347206984544345,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-26T00:00:00Z",
+          "coinbase": 60383.51,
+          "binance": 60458.01,
+          "premium": -0.1232260208366104,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-25T00:00:00Z",
+          "coinbase": 59740.87,
+          "binance": 59832.0,
+          "premium": -0.15230980077550474,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-24T00:00:00Z",
+          "coinbase": 61189.97,
+          "binance": 61270.93,
+          "premium": -0.13213443961108473,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-23T00:00:00Z",
+          "coinbase": 61163.01,
+          "binance": 61271.08,
+          "premium": -0.17638011277098428,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-22T00:00:00Z",
+          "coinbase": 60086.0,
+          "binance": 60215.77,
+          "premium": -0.21550832946253115,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-21T00:00:00Z",
+          "coinbase": 58814.99,
+          "binance": 58951.51,
+          "premium": -0.23158015799764925,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-20T00:00:00Z",
+          "coinbase": 61913.23,
+          "binance": 61986.73,
+          "premium": -0.1185737657075958,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-19T00:00:00Z",
+          "coinbase": 62981.71,
+          "binance": 63068.22,
+          "premium": -0.13716892596619978,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-18T00:00:00Z",
+          "coinbase": 64873.18,
+          "binance": 64947.35,
+          "premium": -0.11420019446520913,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-17T00:00:00Z",
+          "coinbase": 64816.79,
+          "binance": 64882.87,
+          "premium": -0.10184506326554298,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-16T00:00:00Z",
+          "coinbase": 65315.35,
+          "binance": 65351.05,
+          "premium": -0.05462804346678439,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-15T00:00:00Z",
+          "coinbase": 64118.79,
+          "binance": 64150.0,
+          "premium": -0.04865159781761497,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-14T00:00:00Z",
+          "coinbase": 68236.54,
+          "binance": 68314.0,
+          "premium": -0.11338817811868723,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-13T00:00:00Z",
+          "coinbase": 71369.9,
+          "binance": 71460.0,
+          "premium": -0.12608452280996363,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-12T00:00:00Z",
+          "coinbase": 73927.63,
+          "binance": 74015.19,
+          "premium": -0.11830004084296751,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-11T00:00:00Z",
+          "coinbase": 73697.87,
+          "binance": 73796.06,
+          "premium": -0.13305588401331994,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-10T00:00:00Z",
+          "coinbase": 75259.28,
+          "binance": 75368.41,
+          "premium": -0.14479541229541662,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-09T00:00:00Z",
+          "coinbase": 74754.08,
+          "binance": 74851.44,
+          "premium": -0.13007097792640995,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-08T00:00:00Z",
+          "coinbase": 75753.96,
+          "binance": 75867.59,
+          "premium": -0.14977409984948778,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-07T00:00:00Z",
+          "coinbase": 75731.04,
+          "binance": 75844.0,
+          "premium": -0.14893729233690206,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-06T00:00:00Z",
+          "coinbase": 75969.06,
+          "binance": 76088.01,
+          "premium": -0.15633212118440212,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-05T00:00:00Z",
+          "coinbase": 80428.31,
+          "binance": 80504.01,
+          "premium": -0.094032582973196,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-04T00:00:00Z",
+          "coinbase": 77336.75,
+          "binance": 77453.86,
+          "premium": -0.15119969488931861,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-03T00:00:00Z",
+          "coinbase": 76674.13,
+          "binance": 76816.0,
+          "premium": -0.18468808581545512,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-02T00:00:00Z",
+          "coinbase": 78230.55,
+          "binance": 78354.0,
+          "premium": -0.15755417719580367,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-11-01T00:00:00Z",
+          "coinbase": 77423.98,
+          "binance": 77582.02,
+          "premium": -0.20370699293470318,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-31T00:00:00Z",
+          "coinbase": 77180.42,
+          "binance": 77368.77,
+          "premium": -0.24344448024700405,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-30T00:00:00Z",
+          "coinbase": 77780.33,
+          "binance": 77991.89,
+          "premium": -0.27125897320862463,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-29T00:00:00Z",
+          "coinbase": 81249.31,
+          "binance": 81343.5,
+          "premium": -0.1157929029363133,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-28T00:00:00Z",
+          "coinbase": 80799.51,
+          "binance": 80909.77,
+          "premium": -0.13627526070090176,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-27T00:00:00Z",
+          "coinbase": 80008.79,
+          "binance": 80150.56,
+          "premium": -0.17687961256914486,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-26T00:00:00Z",
+          "coinbase": 80053.16,
+          "binance": 80154.09,
+          "premium": -0.12591996241239842,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-25T00:00:00Z",
+          "coinbase": 80769.67,
+          "binance": 80888.16,
+          "premium": -0.14648621009551954,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-24T00:00:00Z",
+          "coinbase": 81078.04,
+          "binance": 81189.43,
+          "premium": -0.13719766230653424,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-23T00:00:00Z",
+          "coinbase": 81307.16,
+          "binance": 81416.09,
+          "premium": -0.13379419227820938,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-22T00:00:00Z",
+          "coinbase": 84024.67,
+          "binance": 84093.42,
+          "premium": -0.08175431561708395,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-21T00:00:00Z",
+          "coinbase": 82938.26,
+          "binance": 83028.15,
+          "premium": -0.10826448620136664,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-20T00:00:00Z",
+          "coinbase": 81837.69,
+          "binance": 81938.4,
+          "premium": -0.1229094051140857,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-19T00:00:00Z",
+          "coinbase": 82006.85,
+          "binance": 82116.0,
+          "premium": -0.13292172049296117,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-18T00:00:00Z",
+          "coinbase": 81378.21,
+          "binance": 81491.04,
+          "premium": -0.13845693956047192,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-17T00:00:00Z",
+          "coinbase": 81500.04,
+          "binance": 81615.64,
+          "premium": -0.141639519092174,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-16T00:00:00Z",
+          "coinbase": 82131.46,
+          "binance": 82245.93,
+          "premium": -0.1391801393698144,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-15T00:00:00Z",
+          "coinbase": 81566.29,
+          "binance": 81682.01,
+          "premium": -0.14167134231882883,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-14T00:00:00Z",
+          "coinbase": 83101.99,
+          "binance": 83169.0,
+          "premium": -0.08057088578677152,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-13T00:00:00Z",
+          "coinbase": 81742.5,
+          "binance": 81850.0,
+          "premium": -0.13133781307269396,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-12T00:00:00Z",
+          "coinbase": 83678.29,
+          "binance": 83773.12,
+          "premium": -0.11319860117421914,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-11T00:00:00Z",
+          "coinbase": 82910.8,
+          "binance": 82988.36,
+          "premium": -0.09345888989733019,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-10T00:00:00Z",
+          "coinbase": 82544.71,
+          "binance": 82635.55,
+          "premium": -0.10992847509334663,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-09T00:00:00Z",
+          "coinbase": 81692.79,
+          "binance": 81754.45,
+          "premium": -0.07542097096855278,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-08T00:00:00Z",
+          "coinbase": 83275.06,
+          "binance": 83321.81,
+          "premium": -0.05610775858085656,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-07T00:00:00Z",
+          "coinbase": 85539.77,
+          "binance": 85549.93,
+          "premium": -0.011876105567824544,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-06T00:00:00Z",
+          "coinbase": 85748.96,
+          "binance": 85766.87,
+          "premium": -0.020882189125008294,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-05T00:00:00Z",
+          "coinbase": 86507.11,
+          "binance": 86530.0,
+          "premium": -0.026453253206980238,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-04T00:00:00Z",
+          "coinbase": 84742.22,
+          "binance": 84753.56,
+          "premium": -0.013379968935818153,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-03T00:00:00Z",
+          "coinbase": 84504.88,
+          "binance": 84518.01,
+          "premium": -0.015535150437167178,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-02T00:00:00Z",
+          "coinbase": 84848.73,
+          "binance": 84880.05,
+          "premium": -0.036899130007581285,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-10-01T00:00:00Z",
+          "coinbase": 83556.14,
+          "binance": 83623.6,
+          "premium": -0.08067100674929087,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-30T00:00:00Z",
+          "coinbase": 83638.42,
+          "binance": 83663.66,
+          "premium": -0.03016841481713805,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-29T00:00:00Z",
+          "coinbase": 83456.74,
+          "binance": 83500.01,
+          "premium": -0.05182035307540682,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-28T00:00:00Z",
+          "coinbase": 84462.14,
+          "binance": 84472.0,
+          "premium": -0.01167250686618051,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-27T00:00:00Z",
+          "coinbase": 84416.65,
+          "binance": 84433.1,
+          "premium": -0.019482880529081606,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-26T00:00:00Z",
+          "coinbase": 84093.13,
+          "binance": 84099.99,
+          "premium": -0.008156956974667893,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-25T00:00:00Z",
+          "coinbase": 84385.46,
+          "binance": 84410.24,
+          "premium": -0.02935662782145863,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-24T00:00:00Z",
+          "coinbase": 84378.31,
+          "binance": 84397.6,
+          "premium": -0.02285610017346465,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-23T00:00:00Z",
+          "coinbase": 86198.05,
+          "binance": 86208.56,
+          "premium": -0.01219136475542568,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-22T00:00:00Z",
+          "coinbase": 86594.94,
+          "binance": 86620.0,
+          "premium": -0.02893096282613715,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-21T00:00:00Z",
+          "coinbase": 81159.64,
+          "binance": 81178.0,
+          "premium": -0.022616965187612408,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-20T00:00:00Z",
+          "coinbase": 81233.91,
+          "binance": 81249.99,
+          "premium": -0.019790771666556514,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-19T00:00:00Z",
+          "coinbase": 80875.04,
+          "binance": 80883.87,
+          "premium": -0.01091688614800454,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-18T00:00:00Z",
+          "coinbase": 76348.74,
+          "binance": 76417.01,
+          "premium": -0.08933874800911472,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-17T00:00:00Z",
+          "coinbase": 76144.99,
+          "binance": 76206.01,
+          "premium": -0.0800724247339547,
+          "daily": true
+        },
+        {
+          "cutoff": "2026-09-16T00:00:00Z",
+          "coinbase": 75584.17,
+          "binance": 75644.48,
+          "premium": -0.0797282233944896,
+          "daily": true
+        }
+      ],
       "source": {
-        "label": "spot_daily",
-        "executedAt": "2026-12-14T03:01:01Z",
-        "links": []
-      },
-      "error": "数据源未能返回可校验的数据"
+        "label": "Coinbase Exchange / Binance Spot",
+        "executedAt": "2026-12-14T03:01:48Z",
+        "links": [
+          {
+            "label": "Coinbase BTC-USD",
+            "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+          },
+          {
+            "label": "Binance Spot",
+            "url": "https://api.binance.com/api/v3/klines"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "取得数据与核对口径",
+            "detail": "Coinbase GET {\"granularity\": 86400, \"start\": \"2026-09-15T00:00:00Z\", \"end\": \"2026-12-14T00:00:00Z\"}；Binance GET {\"symbol\": \"BTCUSDT\", \"interval\": \"1d\", \"startTime\": 1789430400000, \"endTime\": 1797206399999, \"limit\": 90}。按 UTC 开盘时间配对，显示收盘时点。仅取已结束的 K 线，缺一边时溢价留空。"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Coinbase 溢价率",
+            "definition": "(Coinbase BTC/USD ÷ Binance BTC/USDT − 1) × 100%。USD 与 USDT 按报价数值直接比较，包含 USDT 汇率偏差。"
+          }
+        ]
+      }
     },
     "sectors": {
-      "rows": [],
+      "rows": [
+        {
+          "symbol": "BTC",
+          "sector": "主流币",
+          "change": -0.05075025123159049,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "BTCUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ETH",
+          "sector": "主流币",
+          "change": 0.7892481228785941,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ETHUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "XRP",
+          "sector": "L1/L2",
+          "change": 1.0545267489711962,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "XRPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "SOL",
+          "sector": "L1/L2",
+          "change": 0.6303624584135914,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "SOLUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "TRX",
+          "sector": "L1/L2",
+          "change": 1.3563049853372533,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "TRXUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ADA",
+          "sector": "L1/L2",
+          "change": 0.16194331983805377,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ADAUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "SUI",
+          "sector": "L1/L2",
+          "change": -0.1728309713100562,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "SUIUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "GRAM",
+          "sector": "L1/L2",
+          "change": -0.8917197452229297,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "GRAMUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "XLM",
+          "sector": "L1/L2",
+          "change": 0.2437043054427157,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "XLMUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "NEAR",
+          "sector": "L1/L2",
+          "change": 1.3333333333333197,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "NEARUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "DOT",
+          "sector": "L1/L2",
+          "change": 3.153988868274582,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "DOTUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ARB",
+          "sector": "L1/L2",
+          "change": 1.2295081967212962,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ARBUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "OP",
+          "sector": "L1/L2",
+          "change": 0.6546644844517058,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "OPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ATOM",
+          "sector": "L1/L2",
+          "change": -2.106318956870612,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ATOMUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ETC",
+          "sector": "L1/L2",
+          "change": 6.68103448275863,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ETCUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ICP",
+          "sector": "L1/L2",
+          "change": -0.33467202141900243,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ICPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "AVAX",
+          "sector": "L1/L2",
+          "change": 0.524567232033557,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "AVAXUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "HBAR",
+          "sector": "L1/L2",
+          "change": 0.6824482832160417,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "HBARUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "BNB",
+          "sector": "CEX",
+          "change": -0.13117524122904234,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "BNBUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "BP",
+          "sector": "CEX",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "LEO",
+          "sector": "CEX",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "OKB",
+          "sector": "CEX",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "GT",
+          "sector": "CEX",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "HYPE",
+          "sector": "DeFi",
+          "change": 3.659359190556488,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "HYPEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "UNI",
+          "sector": "DeFi",
+          "change": 4.568259836282018,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "UNIUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "PUMP",
+          "sector": "DeFi",
+          "change": 2.714164546225617,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "PUMPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "AAVE",
+          "sector": "DeFi",
+          "change": 1.0885422511502707,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "AAVEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "PENDLE",
+          "sector": "DeFi",
+          "change": 1.729729729729712,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "PENDLEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "LINK",
+          "sector": "DeFi",
+          "change": 1.1503928170594868,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "LINKUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ENA",
+          "sector": "DeFi",
+          "change": 4.020618556701039,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ENAUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ASTER",
+          "sector": "DeFi",
+          "change": -0.47786720321931764,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ASTERUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "LIT",
+          "sector": "DeFi",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "SKY",
+          "sector": "DeFi",
+          "change": 5.456301303718014,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "SKYUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "JUP",
+          "sector": "DeFi",
+          "change": 0.24925224327019269,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "JUPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "PYTH",
+          "sector": "DeFi",
+          "change": 0.1944106925880984,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "PYTHUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "RAY",
+          "sector": "DeFi",
+          "change": 0.9003273917788324,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "RAYUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "CRV",
+          "sector": "DeFi",
+          "change": -0.3961965134706813,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "CRVUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "PONS",
+          "sector": "DeFi",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "CAKE",
+          "sector": "DeFi",
+          "change": 1.376811594202909,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "CAKEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "ZEC",
+          "sector": "隐私",
+          "change": 1.001510658535243,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ZECUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "XMR",
+          "sector": "隐私",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "ONDO",
+          "sector": "RWA",
+          "change": -0.18691588785045843,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "ONDOUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "QNT",
+          "sector": "RWA",
+          "change": -2.9975629569455764,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "QNTUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "TAO",
+          "sector": "AI",
+          "change": 0.4059539918809252,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "TAOUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "VIRTUAL",
+          "sector": "AI",
+          "change": -0.038372985418266836,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "VIRTUALUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "VVV",
+          "sector": "AI",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "PEARL",
+          "sector": "AI",
+          "change": null,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": null,
+          "status": "暂无 Binance USDT 现货"
+        },
+        {
+          "symbol": "DOGE",
+          "sector": "Meme",
+          "change": 0.651534258091635,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "DOGEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "PEPE",
+          "sector": "Meme",
+          "change": 2.5495750708215192,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "PEPEUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "SHIB",
+          "sector": "Meme",
+          "change": 1.2422360248447228,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "SHIBUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "TRUMP",
+          "sector": "Meme",
+          "change": -1.2145748987854255,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "TRUMPUSDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "牛来",
+          "sector": "Meme",
+          "change": -0.8784773060029338,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "牛来USDT",
+          "status": "已核验"
+        },
+        {
+          "symbol": "BONK",
+          "sector": "Meme",
+          "change": -1.058201058201047,
+          "cutoff": "2026-12-14T00:00:00Z",
+          "pair": "BONKUSDT",
+          "status": "已核验"
+        }
+      ],
       "source": {
-        "label": "sectors",
-        "executedAt": "2026-12-14T03:01:01Z",
-        "links": []
-      },
-      "error": "数据源未能返回可校验的数据"
+        "label": "Binance Spot",
+        "executedAt": "2026-12-14T03:01:51Z",
+        "links": [
+          {
+            "label": "Binance Spot API",
+            "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints"
+          },
+          {
+            "label": "Binance 现货交易对",
+            "url": "https://api.binance.com/api/v3/exchangeInfo"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "取得数据与核对口径",
+            "detail": "按自选名单排列。涨跌幅由最近两笔已结束 UTC 日线的收盘价计算。无对应 Binance USDT 现货交易对或未取得完整日线时留空。"
+          }
+        ],
+        "metricDefinitions": []
+      }
     },
     "fees": {
-      "rows": [],
+      "rows": [
+        {
+          "name": "Tron",
+          "fees": 422171.0,
+          "change": -2.6910470535627895,
+          "scope": "公链"
+        },
+        {
+          "name": "BSC",
+          "fees": 249155.0,
+          "change": 7.040976774958541,
+          "scope": "公链"
+        },
+        {
+          "name": "Solana",
+          "fees": 248277.0,
+          "change": -3.1231343720369398,
+          "scope": "公链"
+        },
+        {
+          "name": "Ethereum",
+          "fees": 200502.0,
+          "change": 66.29509828315501,
+          "scope": "公链"
+        },
+        {
+          "name": "Bitcoin",
+          "fees": 93480.0,
+          "change": -25.618256469015567,
+          "scope": "公链"
+        },
+        {
+          "name": "Base",
+          "fees": 46222.0,
+          "change": 4.0356523892052465,
+          "scope": "公链"
+        },
+        {
+          "name": "Polygon",
+          "fees": 27620.0,
+          "change": 11.555393998142094,
+          "scope": "公链"
+        },
+        {
+          "name": "RISE",
+          "fees": 12294.0,
+          "change": 8.681046676096171,
+          "scope": "公链"
+        },
+        {
+          "name": "Tether",
+          "fees": 16815901.0,
+          "change": 0.07254945485253295,
+          "scope": "协议"
+        },
+        {
+          "name": "Circle USDC",
+          "fees": 6876754.0,
+          "change": 0.044619430590886466,
+          "scope": "协议"
+        },
+        {
+          "name": "Polymarket US",
+          "fees": 4516853.0,
+          "change": 49.04611670588452,
+          "scope": "协议"
+        },
+        {
+          "name": "Goldstein G-Funds",
+          "fees": 3070875.0,
+          "change": 99313.24053091615,
+          "scope": "协议"
+        },
+        {
+          "name": "Hyperliquid Perps",
+          "fees": 1705527.0,
+          "change": 16.98125243064057,
+          "scope": "协议"
+        },
+        {
+          "name": "Polymarket International",
+          "fees": 1502821.0,
+          "change": 51.03592027810804,
+          "scope": "协议"
+        },
+        {
+          "name": "PumpSwap",
+          "fees": 1236080.0,
+          "change": -4.5682300714147805,
+          "scope": "协议"
+        },
+        {
+          "name": "Fragment",
+          "fees": 1160900.0,
+          "change": 0.0,
+          "scope": "协议"
+        }
+      ],
       "source": {
-        "label": "fees",
-        "executedAt": "2026-12-14T03:01:01Z",
-        "links": []
-      },
-      "error": "数据源未能返回可校验的数据"
+        "label": "DefiLlama Fees",
+        "executedAt": "2026-12-14T03:01:52Z",
+        "links": [
+          {
+            "label": "DefiLlama Fees",
+            "url": "https://defillama.com/fees"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "取得数据与核对口径",
+            "detail": "GET https://api.llama.fi/overview/fees {\"excludeTotalDataChart\": \"true\", \"excludeTotalDataChartBreakdown\": \"true\", \"dataType\": \"dailyFees\"}。按 DefiLlama 的 Chain 分类区分公链与协议，各取滚动 24 小时前八名；两榜分开看。"
+          }
+        ],
+        "metricDefinitions": []
+      }
     },
     "perps": {
       "rows": [
         {
           "asset": "BTC",
-          "oi": 42678.0954,
-          "notional": 2033824636.287,
-          "funding": 0.00063227,
-          "notionalChange": -7.364192624391775,
-          "oiFrom": "2026-12-13T03:02:09Z",
-          "oiTo": "2026-12-14T03:00:29Z",
+          "oi": 42681.00984,
+          "notional": 2033365989.78744,
+          "funding": 6.955e-05,
+          "notionalChange": -7.296800606401199,
+          "oiFrom": "2026-12-13T03:02:50Z",
+          "oiTo": "2026-12-14T03:01:09Z",
           "funding24h": 0.0071543399999999995,
           "priceChange": -1.5293970164222181,
           "hourEnd": "2026-12-14T02:00:00Z",
           "longLiq": 12741856.97503,
           "shortLiq": 21349768.194520053,
-          "liqFrom": "2026-12-13T03:02:01Z",
-          "liqTo": "2026-12-14T03:00:31Z"
+          "liqFrom": "2026-12-13T03:02:47Z",
+          "liqTo": "2026-12-14T03:01:17Z"
         },
         {
           "asset": "ETH",
-          "oi": 767162.4275999999,
-          "notional": 1135937406.54732,
+          "oi": 766772.0448,
+          "notional": 1135129335.12192,
           "funding": 0.00125,
-          "notionalChange": 1.9080806990320331,
-          "oiFrom": "2026-12-13T03:02:09Z",
-          "oiTo": "2026-12-14T03:00:29Z",
+          "notionalChange": 1.9248044524758479,
+          "oiFrom": "2026-12-13T03:02:50Z",
+          "oiTo": "2026-12-14T03:01:09Z",
           "funding24h": 0.01787154,
           "priceChange": -0.5796508456082927,
           "hourEnd": "2026-12-14T02:00:00Z",
           "longLiq": 43210.92473,
           "shortLiq": 642366.7993200005,
-          "liqFrom": "2026-12-13T03:02:01Z",
-          "liqTo": "2026-12-14T03:00:31Z"
+          "liqFrom": "2026-12-13T03:02:47Z",
+          "liqTo": "2026-12-14T03:01:17Z"
         },
         {
           "asset": "SOL",
-          "oi": 4635415.54,
-          "notional": 267460231.867122,
-          "funding": 0.00125,
-          "notionalChange": 1.6352410153958052,
-          "oiFrom": "2026-12-13T03:02:09Z",
-          "oiTo": "2026-12-14T03:00:29Z",
+          "oi": 4637205.66,
+          "notional": 267534306.14238,
+          "funding": 0.0011531299999999998,
+          "notionalChange": 1.5796862717488924,
+          "oiFrom": "2026-12-13T03:02:50Z",
+          "oiTo": "2026-12-14T03:01:09Z",
           "funding24h": 0.01728045,
           "priceChange": -0.9018105849582181,
           "hourEnd": "2026-12-14T02:00:00Z",
           "longLiq": 926.3676800000001,
           "shortLiq": 132016.14546999996,
-          "liqFrom": "2026-12-13T03:02:01Z",
-          "liqTo": "2026-12-14T03:00:31Z"
+          "liqFrom": "2026-12-13T03:02:47Z",
+          "liqTo": "2026-12-14T03:01:17Z"
         },
         {
           "asset": "HYPE",
-          "oi": 18442999.659999993,
-          "notional": 1121611024.3228996,
+          "oi": 18443059.299999997,
+          "notional": 1122278601.4643,
           "funding": 0.00125,
-          "notionalChange": 0.6750020723041095,
-          "oiFrom": "2026-12-13T03:02:09Z",
-          "oiTo": "2026-12-14T03:00:29Z",
+          "notionalChange": 0.5889960040515785,
+          "oiFrom": "2026-12-13T03:02:50Z",
+          "oiTo": "2026-12-14T03:01:09Z",
           "funding24h": 0.02967177,
           "priceChange": 1.8143332325370354,
           "hourEnd": "2026-12-14T02:00:00Z",
           "longLiq": 3598.35557,
           "shortLiq": 44693.172730000006,
-          "liqFrom": "2026-12-13T03:02:01Z",
-          "liqTo": "2026-12-14T03:00:31Z"
+          "liqFrom": "2026-12-13T03:02:47Z",
+          "liqTo": "2026-12-14T03:01:17Z"
         }
       ],
       "source": {
         "label": "Hyperliquid / Ironflow",
-        "executedAt": "2026-12-14T03:01:04Z",
+        "executedAt": "2026-12-14T03:01:54Z",
         "links": [
           {
             "label": "Hyperliquid 永续 API",
@@ -2476,7 +4872,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-14T03:01:03Z",
+        "executedAt": "2026-12-14T03:01:53Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4841,7 +7237,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-14T03:01:03Z",
+        "executedAt": "2026-12-14T03:01:53Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7421,7 +9817,7 @@
       ],
       "source": {
         "label": "DefiLlama / Coinbase Exchange",
-        "executedAt": "2026-12-14T03:01:04Z",
+        "executedAt": "2026-12-14T03:01:54Z",
         "links": [
           {
             "label": "DefiLlama Stablecoins",
@@ -11119,7 +13515,7 @@
       ],
       "source": {
         "label": "FRED / Yahoo Finance / CNBC",
-        "executedAt": "2026-12-14T03:01:21Z",
+        "executedAt": "2026-12-14T03:02:09Z",
         "links": [
           {
             "label": "DGS2",
@@ -11612,7 +14008,7 @@
       ],
       "source": {
         "label": "FRED H.4.1",
-        "executedAt": "2026-12-14T03:01:14Z",
+        "executedAt": "2026-12-14T03:02:02Z",
         "links": [
           {
             "label": "WALCL",
@@ -16760,7 +19156,7 @@
       ],
       "source": {
         "label": "Coin Metrics Community API",
-        "executedAt": "2026-12-14T03:01:05Z",
+        "executedAt": "2026-12-14T03:01:55Z",
         "links": [
           {
             "label": "Coin Metrics Exchange Supply",
@@ -19931,7 +22327,7 @@
       ],
       "source": {
         "label": "CoinMarketCap · All Exchanges",
-        "executedAt": "2026-12-14T03:01:05Z",
+        "executedAt": "2026-12-14T03:01:54Z",
         "links": [
           {
             "label": "CMC 历史清算",
@@ -20653,7 +23049,7 @@
       ],
       "source": {
         "label": "Coin Metrics / MacroMicro / Coinbase",
-        "executedAt": "2026-12-14T03:01:05Z",
+        "executedAt": "2026-12-14T03:01:55Z",
         "links": [
           {
             "label": "Coin Metrics HashRate",
@@ -23922,7 +26318,7 @@
       ],
       "source": {
         "label": "Binance / Coinbase",
-        "executedAt": "2026-12-14T03:01:20Z",
+        "executedAt": "2026-12-14T03:02:09Z",
         "links": [
           {
             "label": "Binance Public Data",
@@ -24754,7 +27150,7 @@
           "day": "2026-12-13",
           "price": 47570.2,
           "funding": -0.006786730344039999,
-          "oiUsd": 1541435807.927754,
+          "oiUsd": 1539279210.3194036,
           "sampleTime": "2026-12-13T16:00:00Z",
           "oiSource": "OKX 日档"
         },
@@ -25564,7 +27960,7 @@
           "day": "2026-12-13",
           "price": 1469.21,
           "funding": -0.00194975293491,
-          "oiUsd": 1029570814.0742414,
+          "oiUsd": 1026532973.0439016,
           "sampleTime": "2026-12-13T16:00:00Z",
           "oiSource": "OKX 日档"
         },
@@ -27191,7 +29587,7 @@
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-14T03:01:20Z",
+        "executedAt": "2026-12-14T03:02:09Z",
         "links": [
           {
             "label": "OKX API",
@@ -28816,9 +31212,9 @@
           "day": "2026-12-12",
           "price": 1457.4,
           "funding": 0.01628233,
-          "oiUsd": 1099228430.4388785,
-          "sampleTime": "2026-12-13T00:00:00Z",
-          "oiSource": "Ironflow 小时末"
+          "oiUsd": 1100000000.0,
+          "sampleTime": null,
+          "oiSource": "Blockmetric（页面取整）"
         },
         {
           "asset": "ETH",
@@ -30452,7 +32848,7 @@
       ],
       "source": {
         "label": "Hyperliquid / Ironflow / Blockmetric",
-        "executedAt": "2026-12-14T03:01:20Z",
+        "executedAt": "2026-12-14T03:02:09Z",
         "links": [
           {
             "label": "Ironflow Open Interest",
@@ -30513,7 +32909,7 @@
       ],
       "source": {
         "label": "Binance USDⓈ-M",
-        "executedAt": "2026-12-14T03:01:06Z",
+        "executedAt": "2026-12-14T03:01:56Z",
         "links": [
           {
             "label": "Binance USDⓈ-M",
@@ -35242,7 +37638,7 @@
       ],
       "source": {
         "label": "Binance USDⓈ-M",
-        "executedAt": "2026-12-14T03:01:06Z",
+        "executedAt": "2026-12-14T03:01:56Z",
         "links": [
           {
             "label": "Binance USDⓈ-M",
@@ -35268,8 +37664,8 @@
           "asset": "BTC",
           "hourEnd": "2026-12-14T02:00:00Z",
           "oiTo": "2026-12-14T02:00:00Z",
-          "notional": 1541435807.927754,
-          "notionalChange": -1.708633297037565,
+          "notional": 1539305431.2375638,
+          "notionalChange": -1.8444791333636412,
           "priceChange": -1.504279433643707,
           "funding24h": -0.00822144714121
         },
@@ -35277,8 +37673,8 @@
           "asset": "ETH",
           "hourEnd": "2026-12-14T02:00:00Z",
           "oiTo": "2026-12-14T02:00:00Z",
-          "notional": 1029570814.0742414,
-          "notionalChange": 2.5834650691945127,
+          "notional": 1026211877.5431014,
+          "notionalChange": 2.248790325503691,
           "priceChange": -0.5619893331150871,
           "funding24h": -0.0011836597153800003
         },
@@ -35286,8 +37682,8 @@
           "asset": "SOL",
           "hourEnd": "2026-12-14T02:00:00Z",
           "oiTo": "2026-12-14T02:00:00Z",
-          "notional": 155465362.8861001,
-          "notionalChange": -0.26799842969054133,
+          "notional": 155278503.80370012,
+          "notionalChange": -0.3878696984630947,
           "priceChange": -0.8880376110046995,
           "funding24h": -0.0019431936397199994
         },
@@ -35303,7 +37699,7 @@
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-14T03:01:05Z",
+        "executedAt": "2026-12-14T03:01:55Z",
         "links": [
           {
             "label": "OKX",
@@ -35801,7 +38197,7 @@
           "asset": "BTC",
           "hour": "2026-12-09T23:00:00Z",
           "price": 50340.2,
-          "oiUsd": 1627816086.9919856,
+          "oiUsd": null,
           "funding": null
         },
         {
@@ -36494,7 +38890,7 @@
           "asset": "BTC",
           "hour": "2026-12-14T02:00:00Z",
           "price": 47136.9,
-          "oiUsd": 1541435807.927754,
+          "oiUsd": 1539305431.2375638,
           "funding": null
         },
         {
@@ -36977,7 +39373,7 @@
           "asset": "ETH",
           "hour": "2026-12-09T23:00:00Z",
           "price": 1508.99,
-          "oiUsd": 995514361.3223523,
+          "oiUsd": null,
           "funding": null
         },
         {
@@ -37670,7 +40066,7 @@
           "asset": "ETH",
           "hour": "2026-12-14T02:00:00Z",
           "price": 1457.98,
-          "oiUsd": 1029570814.0742414,
+          "oiUsd": 1026211877.5431014,
           "funding": null
         },
         {
@@ -38153,7 +40549,7 @@
           "asset": "SOL",
           "hour": "2026-12-09T23:00:00Z",
           "price": 62.19,
-          "oiUsd": 154823268.12200004,
+          "oiUsd": null,
           "funding": null
         },
         {
@@ -38846,7 +41242,7 @@
           "asset": "SOL",
           "hour": "2026-12-14T02:00:00Z",
           "price": 56.92,
-          "oiUsd": 155465362.8861001,
+          "oiUsd": 155278503.80370012,
           "funding": null
         },
         {
@@ -40028,7 +42424,7 @@
       ],
       "source": {
         "label": "OKX",
-        "executedAt": "2026-12-14T03:01:05Z",
+        "executedAt": "2026-12-14T03:01:55Z",
         "links": [
           {
             "label": "OKX",
@@ -46097,7 +48493,7 @@
       ],
       "source": {
         "label": "Hyperliquid / Ironflow",
-        "executedAt": "2026-12-14T03:01:06Z",
+        "executedAt": "2026-12-14T03:01:55Z",
         "links": [
           {
             "label": "Hyperliquid 永续 API",
@@ -47022,7 +49418,7 @@
       ],
       "source": {
         "label": "Silicon Data / Ornn OCPI",
-        "executedAt": "2026-12-14T03:01:21Z",
+        "executedAt": "2026-12-14T03:02:09Z",
         "links": [
           {
             "label": "Silicon Data Index",
