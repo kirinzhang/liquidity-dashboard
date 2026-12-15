@@ -4886,12 +4886,12 @@
           "flow": null,
           "price": 45702.56,
           "status": "部分披露",
-          "provisionalFlow": -135.1
+          "provisionalFlow": -289.0
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-15T03:03:25Z",
+        "executedAt": "2026-12-15T07:36:44Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4906,6 +4906,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-15 11:05 核对（经 Farside 原表交叉核验）；美东 12月14日 BTC 部分披露暂计 -135.1M（FBTC -115.4M / GBTC -48.0M / MSBT -5.6M / BITB -3.3M / BTC +37.2M，BTCO·EZBC·HODL·BTCW 为 0，IBIT·ARKB·BRRR 待报）、ETH 部分披露暂计 -36.9M（ETHA·ETHB 待报，其余基金合计净流出 36.9M）；美东 12月11日 BTC 完整 -197.2M、ETH 完整 -3.0M 无变化，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-15 15:37 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
@@ -7267,15 +7271,14 @@
         },
         {
           "date": "2026-12-14",
-          "flow": null,
+          "flow": -46.5,
           "price": 1383.44,
-          "status": "部分披露",
-          "provisionalFlow": -36.9
+          "status": "完整"
         }
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-15T03:03:25Z",
+        "executedAt": "2026-12-15T07:36:44Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7290,6 +7293,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 北京时间 2026-12-15 11:05 核对（经 Farside 原表交叉核验）；美东 12月14日 BTC 部分披露暂计 -135.1M（FBTC -115.4M / GBTC -48.0M / MSBT -5.6M / BITB -3.3M / BTC +37.2M，BTCO·EZBC·HODL·BTCW 为 0，IBIT·ARKB·BRRR 待报）、ETH 部分披露暂计 -36.9M（ETHA·ETHB 待报，其余基金合计净流出 36.9M）；美东 12月11日 BTC 完整 -197.2M、ETH 完整 -3.0M 无变化，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-15 15:37 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
