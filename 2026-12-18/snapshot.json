@@ -4908,7 +4908,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-18T06:37:32Z",
+        "executedAt": "2026-12-18T07:08:07Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4927,6 +4927,10 @@
           {
             "title": "15:30 ETF 更新",
             "detail": "北京时间 2026-12-18 14:36 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-18 15:08 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
@@ -7313,7 +7317,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-18T06:37:32Z",
+        "executedAt": "2026-12-18T07:08:07Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7332,6 +7336,10 @@
           {
             "title": "15:30 ETF 更新",
             "detail": "北京时间 2026-12-18 14:36 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-18 15:08 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
