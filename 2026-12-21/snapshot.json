@@ -4914,7 +4914,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-21T01:01:38Z",
+        "executedAt": "2026-12-21T07:08:21Z",
         "links": [
           {
             "label": "Farside BTC ETF",
@@ -4929,6 +4929,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 2026-12-19 15:08，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-21 15:10 复核 Farside 逐基金披露，更新 BTC ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
@@ -7321,7 +7325,7 @@
       ],
       "source": {
         "label": "Farside Investors / Coinbase Exchange",
-        "executedAt": "2026-12-21T01:01:38Z",
+        "executedAt": "2026-12-21T07:08:21Z",
         "links": [
           {
             "label": "Farside ETH ETF",
@@ -7336,6 +7340,10 @@
           {
             "title": "取得数据与核对口径",
             "detail": "Farside 摘录核对于 2026-12-19 15:08，原表 Total 列为百万美元。暂计净流量另列，正式净流量仅在活跃基金全部有值后填入。非交易日无流量。币价为对应交易日同名 UTC 日期的 Coinbase 日线收盘价。"
+          },
+          {
+            "title": "15:30 ETF 更新",
+            "detail": "北京时间 2026-12-21 15:10 复核 Farside 逐基金披露，更新 ETH ETF 序列与披露状态。"
           }
         ],
         "metricDefinitions": []
