@@ -51313,8 +51313,8 @@
           "level": 0,
           "baseline": -0.0666,
           "claim": "预计 UTC 2026 年 12 月 20 日（北京 12 月 21 日 08:00）Coinbase BTC 日线相对币安溢价继续为负（低于 0%）。",
-          "status": "待结算",
-          "value": null
+          "status": "命中",
+          "value": -0.08638551754980356
         },
         {
           "id": "2026-12-20-2",
@@ -51341,6 +51341,45 @@
           "claim": "预计美东 2026 年 12 月 21 日 VIX 恐慌指数（VIXCLS）收盘高于 17.50。",
           "status": "待结算",
           "value": null
+        },
+        {
+          "id": "2026-12-21-1",
+          "issue": "2026-12-21",
+          "day": "2026-12-21",
+          "factor": "资金",
+          "metric": "premium_pct",
+          "op": "\u003c",
+          "level": 0,
+          "baseline": -0.0864,
+          "claim": "预计 UTC 2026 年 12 月 21 日（北京 12 月 22 日 08:00）Coinbase BTC 日线相对币安溢价继续为负（低于 0%）。",
+          "status": "待结算",
+          "value": null
+        },
+        {
+          "id": "2026-12-21-2",
+          "issue": "2026-12-21",
+          "day": "2026-12-21",
+          "factor": "利率",
+          "metric": "DXY",
+          "op": ">",
+          "level": 105.8,
+          "baseline": 106.29,
+          "claim": "预计美东 2026 年 12 月 21 日美元指数（DXY）收盘高于 105.80。",
+          "status": "待结算",
+          "value": null
+        },
+        {
+          "id": "2026-12-21-3",
+          "issue": "2026-12-21",
+          "day": "2026-12-22",
+          "factor": "利率",
+          "metric": "DGS10",
+          "op": ">",
+          "level": 4.9,
+          "baseline": 4.98,
+          "claim": "预计美东 2026 年 12 月 22 日 10 年期美债收益率（DGS10）收盘高于 4.90%。",
+          "status": "待结算",
+          "value": null
         }
       ],
       "source": {
@@ -51357,6 +51396,2637 @@
           {
             "label": "命中率",
             "definition": "已结算预测中达到事前锁定方向与目标位的比例。"
+          }
+        ]
+      }
+    },
+    "robinhood_eco": {
+      "rows": [
+        {
+          "day": "2026-09-18",
+          "tvlM": 956.97,
+          "stablecoinM": 1041.4,
+          "dexVolM": 1568.64,
+          "ponsFeesK": 2940.83,
+          "ponsRevK": 447.83
+        },
+        {
+          "day": "2026-09-19",
+          "tvlM": 979.71,
+          "stablecoinM": 1078.2,
+          "dexVolM": 1127.49,
+          "ponsFeesK": 3084.97,
+          "ponsRevK": 470.8
+        },
+        {
+          "day": "2026-09-20",
+          "tvlM": 1004.32,
+          "stablecoinM": 1069.33,
+          "dexVolM": 1083.42,
+          "ponsFeesK": 2031.42,
+          "ponsRevK": 304.44
+        },
+        {
+          "day": "2026-09-21",
+          "tvlM": 991.87,
+          "stablecoinM": 1077.49,
+          "dexVolM": 1768.88,
+          "ponsFeesK": 3389.36,
+          "ponsRevK": 535.19
+        },
+        {
+          "day": "2026-09-22",
+          "tvlM": 994.64,
+          "stablecoinM": 1106.32,
+          "dexVolM": 1498.85,
+          "ponsFeesK": 2580.03,
+          "ponsRevK": 376.8
+        },
+        {
+          "day": "2026-09-23",
+          "tvlM": 1009.23,
+          "stablecoinM": 1095.05,
+          "dexVolM": 1421.76,
+          "ponsFeesK": 2444.75,
+          "ponsRevK": 354.88
+        },
+        {
+          "day": "2026-09-24",
+          "tvlM": 996.53,
+          "stablecoinM": 1077.88,
+          "dexVolM": 1411.54,
+          "ponsFeesK": 1818.11,
+          "ponsRevK": 256.04
+        },
+        {
+          "day": "2026-09-25",
+          "tvlM": 1001.84,
+          "stablecoinM": 1068.29,
+          "dexVolM": 1296.84,
+          "ponsFeesK": 1610.98,
+          "ponsRevK": 245.9
+        },
+        {
+          "day": "2026-09-26",
+          "tvlM": 1017.29,
+          "stablecoinM": 1069.15,
+          "dexVolM": 785.78,
+          "ponsFeesK": 1680.96,
+          "ponsRevK": 249.47
+        },
+        {
+          "day": "2026-09-27",
+          "tvlM": 1025.59,
+          "stablecoinM": 1067.61,
+          "dexVolM": 883.43,
+          "ponsFeesK": 1311.31,
+          "ponsRevK": 191.53
+        },
+        {
+          "day": "2026-09-28",
+          "tvlM": 1023.34,
+          "stablecoinM": 1066.52,
+          "dexVolM": 1490.39,
+          "ponsFeesK": 1460.98,
+          "ponsRevK": 226.38
+        },
+        {
+          "day": "2026-09-29",
+          "tvlM": 1010.48,
+          "stablecoinM": 1065.15,
+          "dexVolM": 1527.29,
+          "ponsFeesK": 1628.91,
+          "ponsRevK": 266.72
+        },
+        {
+          "day": "2026-09-30",
+          "tvlM": 1015.3,
+          "stablecoinM": 1060.01,
+          "dexVolM": 1406.58,
+          "ponsFeesK": 1683.11,
+          "ponsRevK": 291.25
+        },
+        {
+          "day": "2026-10-01",
+          "tvlM": 1016.34,
+          "stablecoinM": 1071.42,
+          "dexVolM": 1422.17,
+          "ponsFeesK": 1362.46,
+          "ponsRevK": 213.64
+        },
+        {
+          "day": "2026-10-02",
+          "tvlM": 1034.67,
+          "stablecoinM": 1071.12,
+          "dexVolM": 1239.55,
+          "ponsFeesK": 1400.83,
+          "ponsRevK": 214.23
+        },
+        {
+          "day": "2026-10-03",
+          "tvlM": 1037.63,
+          "stablecoinM": 1084.84,
+          "dexVolM": 678.9,
+          "ponsFeesK": 1074.18,
+          "ponsRevK": 162.86
+        },
+        {
+          "day": "2026-10-04",
+          "tvlM": 1047.55,
+          "stablecoinM": 1084.49,
+          "dexVolM": 910.41,
+          "ponsFeesK": 877.03,
+          "ponsRevK": 127.28
+        },
+        {
+          "day": "2026-10-05",
+          "tvlM": 1044.84,
+          "stablecoinM": 1087.81,
+          "dexVolM": 1088.42,
+          "ponsFeesK": 894.55,
+          "ponsRevK": 124.9
+        },
+        {
+          "day": "2026-10-06",
+          "tvlM": 1050.93,
+          "stablecoinM": 1113.34,
+          "dexVolM": 871.82,
+          "ponsFeesK": 710.3,
+          "ponsRevK": 104.39
+        },
+        {
+          "day": "2026-10-07",
+          "tvlM": 1051.94,
+          "stablecoinM": 1112.64,
+          "dexVolM": 1021.63,
+          "ponsFeesK": 635.2,
+          "ponsRevK": 88.66
+        },
+        {
+          "day": "2026-10-08",
+          "tvlM": 1044.55,
+          "stablecoinM": 1097.62,
+          "dexVolM": 1129.57,
+          "ponsFeesK": 544.36,
+          "ponsRevK": 74.76
+        },
+        {
+          "day": "2026-10-09",
+          "tvlM": 1029.97,
+          "stablecoinM": 1093.32,
+          "dexVolM": 758.14,
+          "ponsFeesK": 562.07,
+          "ponsRevK": 72.32
+        },
+        {
+          "day": "2026-10-10",
+          "tvlM": 1037.32,
+          "stablecoinM": 1101.39,
+          "dexVolM": 565.09,
+          "ponsFeesK": 458.21,
+          "ponsRevK": 59.88
+        },
+        {
+          "day": "2026-10-11",
+          "tvlM": 1051.75,
+          "stablecoinM": 1099.1,
+          "dexVolM": 545.24,
+          "ponsFeesK": 343.0,
+          "ponsRevK": 47.06
+        },
+        {
+          "day": "2026-10-12",
+          "tvlM": 1057.64,
+          "stablecoinM": 1102.49,
+          "dexVolM": 971.48,
+          "ponsFeesK": 613.28,
+          "ponsRevK": 103.57
+        },
+        {
+          "day": "2026-10-13",
+          "tvlM": 1049.1,
+          "stablecoinM": 1099.67,
+          "dexVolM": 1092.0,
+          "ponsFeesK": 437.53,
+          "ponsRevK": 67.45
+        },
+        {
+          "day": "2026-10-14",
+          "tvlM": 1058.47,
+          "stablecoinM": 1105.23,
+          "dexVolM": 1132.29,
+          "ponsFeesK": 559.87,
+          "ponsRevK": 81.66
+        },
+        {
+          "day": "2026-10-15",
+          "tvlM": 1041.49,
+          "stablecoinM": 1098.06,
+          "dexVolM": 998.02,
+          "ponsFeesK": 452.23,
+          "ponsRevK": 65.04
+        },
+        {
+          "day": "2026-10-16",
+          "tvlM": 1045.63,
+          "stablecoinM": 1084.41,
+          "dexVolM": 872.87,
+          "ponsFeesK": 539.61,
+          "ponsRevK": 76.55
+        },
+        {
+          "day": "2026-10-17",
+          "tvlM": 1047.59,
+          "stablecoinM": 1092.42,
+          "dexVolM": 580.62,
+          "ponsFeesK": 474.01,
+          "ponsRevK": 61.12
+        },
+        {
+          "day": "2026-10-18",
+          "tvlM": 1053.68,
+          "stablecoinM": 1087.26,
+          "dexVolM": 745.26,
+          "ponsFeesK": 267.39,
+          "ponsRevK": 36.4
+        },
+        {
+          "day": "2026-10-19",
+          "tvlM": 1124.74,
+          "stablecoinM": 1082.12,
+          "dexVolM": 886.95,
+          "ponsFeesK": 446.19,
+          "ponsRevK": 67.95
+        },
+        {
+          "day": "2026-10-20",
+          "tvlM": 1130.3,
+          "stablecoinM": 1096.96,
+          "dexVolM": 913.89,
+          "ponsFeesK": 541.31,
+          "ponsRevK": 78.68
+        },
+        {
+          "day": "2026-10-21",
+          "tvlM": 1144.63,
+          "stablecoinM": 1086.77,
+          "dexVolM": 858.96,
+          "ponsFeesK": 483.46,
+          "ponsRevK": 73.85
+        },
+        {
+          "day": "2026-10-22",
+          "tvlM": 1153.31,
+          "stablecoinM": 1109.06,
+          "dexVolM": 714.83,
+          "ponsFeesK": 417.23,
+          "ponsRevK": 61.94
+        },
+        {
+          "day": "2026-10-23",
+          "tvlM": 1132.12,
+          "stablecoinM": 1085.38,
+          "dexVolM": 723.03,
+          "ponsFeesK": 395.48,
+          "ponsRevK": 54.72
+        },
+        {
+          "day": "2026-10-24",
+          "tvlM": 1136.48,
+          "stablecoinM": 1079.37,
+          "dexVolM": 485.82,
+          "ponsFeesK": 254.31,
+          "ponsRevK": 36.89
+        },
+        {
+          "day": "2026-10-25",
+          "tvlM": 1132.43,
+          "stablecoinM": 1079.0,
+          "dexVolM": 523.93,
+          "ponsFeesK": 211.73,
+          "ponsRevK": 34.54
+        },
+        {
+          "day": "2026-10-26",
+          "tvlM": 1131.58,
+          "stablecoinM": 1079.39,
+          "dexVolM": 714.46,
+          "ponsFeesK": 315.39,
+          "ponsRevK": 48.85
+        },
+        {
+          "day": "2026-10-27",
+          "tvlM": 1127.87,
+          "stablecoinM": 1082.24,
+          "dexVolM": 570.14,
+          "ponsFeesK": 332.27,
+          "ponsRevK": 51.33
+        },
+        {
+          "day": "2026-10-28",
+          "tvlM": 1130.58,
+          "stablecoinM": 1092.53,
+          "dexVolM": 713.52,
+          "ponsFeesK": 416.87,
+          "ponsRevK": 62.67
+        },
+        {
+          "day": "2026-10-29",
+          "tvlM": 1134.02,
+          "stablecoinM": 1101.6,
+          "dexVolM": 907.67,
+          "ponsFeesK": 363.77,
+          "ponsRevK": 60.1
+        },
+        {
+          "day": "2026-10-30",
+          "tvlM": 1088.16,
+          "stablecoinM": 1087.37,
+          "dexVolM": 762.75,
+          "ponsFeesK": 219.98,
+          "ponsRevK": 36.53
+        },
+        {
+          "day": "2026-10-31",
+          "tvlM": 1088.64,
+          "stablecoinM": 1044.66,
+          "dexVolM": 359.13,
+          "ponsFeesK": 156.92,
+          "ponsRevK": 27.29
+        },
+        {
+          "day": "2026-11-01",
+          "tvlM": 1085.57,
+          "stablecoinM": 1046.19,
+          "dexVolM": 371.08,
+          "ponsFeesK": 169.23,
+          "ponsRevK": 26.87
+        },
+        {
+          "day": "2026-11-02",
+          "tvlM": 1085.82,
+          "stablecoinM": 1044.82,
+          "dexVolM": 620.24,
+          "ponsFeesK": 229.86,
+          "ponsRevK": 32.3
+        },
+        {
+          "day": "2026-11-03",
+          "tvlM": 1063.86,
+          "stablecoinM": 1059.2,
+          "dexVolM": 581.87,
+          "ponsFeesK": 202.33,
+          "ponsRevK": 31.03
+        },
+        {
+          "day": "2026-11-04",
+          "tvlM": 1074.84,
+          "stablecoinM": 1047.24,
+          "dexVolM": 868.12,
+          "ponsFeesK": 294.81,
+          "ponsRevK": 43.2
+        },
+        {
+          "day": "2026-11-05",
+          "tvlM": 1089.23,
+          "stablecoinM": 1069.27,
+          "dexVolM": 982.22,
+          "ponsFeesK": 261.28,
+          "ponsRevK": 45.9
+        },
+        {
+          "day": "2026-11-06",
+          "tvlM": 1050.01,
+          "stablecoinM": 1040.06,
+          "dexVolM": 723.48,
+          "ponsFeesK": 221.22,
+          "ponsRevK": 33.15
+        },
+        {
+          "day": "2026-11-07",
+          "tvlM": 1068.88,
+          "stablecoinM": 1044.79,
+          "dexVolM": 302.25,
+          "ponsFeesK": 182.59,
+          "ponsRevK": 27.37
+        },
+        {
+          "day": "2026-11-08",
+          "tvlM": 1083.38,
+          "stablecoinM": 1053.75,
+          "dexVolM": 389.01,
+          "ponsFeesK": 160.27,
+          "ponsRevK": 24.97
+        },
+        {
+          "day": "2026-11-09",
+          "tvlM": 1057.82,
+          "stablecoinM": 1036.53,
+          "dexVolM": 716.25,
+          "ponsFeesK": 193.01,
+          "ponsRevK": 29.24
+        },
+        {
+          "day": "2026-11-10",
+          "tvlM": 1068.84,
+          "stablecoinM": 1052.96,
+          "dexVolM": 565.85,
+          "ponsFeesK": 167.04,
+          "ponsRevK": 24.08
+        },
+        {
+          "day": "2026-11-11",
+          "tvlM": 1054.75,
+          "stablecoinM": 1050.37,
+          "dexVolM": 645.78,
+          "ponsFeesK": 164.53,
+          "ponsRevK": 25.3
+        },
+        {
+          "day": "2026-11-12",
+          "tvlM": 1055.12,
+          "stablecoinM": 1042.7,
+          "dexVolM": 654.77,
+          "ponsFeesK": 115.32,
+          "ponsRevK": 17.73
+        },
+        {
+          "day": "2026-11-13",
+          "tvlM": 1034.09,
+          "stablecoinM": 1038.92,
+          "dexVolM": 584.19,
+          "ponsFeesK": 123.82,
+          "ponsRevK": 18.47
+        },
+        {
+          "day": "2026-11-14",
+          "tvlM": 1025.4,
+          "stablecoinM": 1026.93,
+          "dexVolM": 578.76,
+          "ponsFeesK": 111.76,
+          "ponsRevK": 16.29
+        },
+        {
+          "day": "2026-11-15",
+          "tvlM": 1007.88,
+          "stablecoinM": 1023.43,
+          "dexVolM": 541.31,
+          "ponsFeesK": 94.58,
+          "ponsRevK": 13.24
+        },
+        {
+          "day": "2026-11-16",
+          "tvlM": 1010.48,
+          "stablecoinM": 1025.47,
+          "dexVolM": 619.3,
+          "ponsFeesK": 137.87,
+          "ponsRevK": 19.68
+        },
+        {
+          "day": "2026-11-17",
+          "tvlM": 990.25,
+          "stablecoinM": 1020.47,
+          "dexVolM": 535.02,
+          "ponsFeesK": 136.32,
+          "ponsRevK": 18.48
+        },
+        {
+          "day": "2026-11-18",
+          "tvlM": 990.25,
+          "stablecoinM": 1019.4,
+          "dexVolM": 506.62,
+          "ponsFeesK": 114.92,
+          "ponsRevK": 17.45
+        },
+        {
+          "day": "2026-11-19",
+          "tvlM": 989.71,
+          "stablecoinM": 1018.87,
+          "dexVolM": 648.15,
+          "ponsFeesK": 137.1,
+          "ponsRevK": 24.74
+        },
+        {
+          "day": "2026-11-20",
+          "tvlM": 991.92,
+          "stablecoinM": 1018.38,
+          "dexVolM": 652.53,
+          "ponsFeesK": 114.74,
+          "ponsRevK": 18.72
+        },
+        {
+          "day": "2026-11-21",
+          "tvlM": 946.49,
+          "stablecoinM": 999.53,
+          "dexVolM": 479.14,
+          "ponsFeesK": 88.06,
+          "ponsRevK": 11.64
+        },
+        {
+          "day": "2026-11-22",
+          "tvlM": 950.81,
+          "stablecoinM": 1000.81,
+          "dexVolM": 424.01,
+          "ponsFeesK": 70.7,
+          "ponsRevK": 9.34
+        },
+        {
+          "day": "2026-11-23",
+          "tvlM": 951.86,
+          "stablecoinM": 999.98,
+          "dexVolM": 800.55,
+          "ponsFeesK": 114.32,
+          "ponsRevK": 15.36
+        },
+        {
+          "day": "2026-11-24",
+          "tvlM": 972.53,
+          "stablecoinM": 1021.57,
+          "dexVolM": 611.57,
+          "ponsFeesK": 118.56,
+          "ponsRevK": 15.93
+        },
+        {
+          "day": "2026-11-25",
+          "tvlM": 962.42,
+          "stablecoinM": 1016.42,
+          "dexVolM": 638.9,
+          "ponsFeesK": 141.23,
+          "ponsRevK": 16.99
+        },
+        {
+          "day": "2026-11-26",
+          "tvlM": 959.67,
+          "stablecoinM": 1015.83,
+          "dexVolM": 436.49,
+          "ponsFeesK": 203.75,
+          "ponsRevK": 22.5
+        },
+        {
+          "day": "2026-11-27",
+          "tvlM": 984.71,
+          "stablecoinM": 1011.39,
+          "dexVolM": 531.64,
+          "ponsFeesK": 165.69,
+          "ponsRevK": 20.51
+        },
+        {
+          "day": "2026-11-28",
+          "tvlM": 996.23,
+          "stablecoinM": 1013.5,
+          "dexVolM": 346.45,
+          "ponsFeesK": 112.89,
+          "ponsRevK": 13.41
+        },
+        {
+          "day": "2026-11-29",
+          "tvlM": 998.47,
+          "stablecoinM": 1015.15,
+          "dexVolM": 368.61,
+          "ponsFeesK": 101.76,
+          "ponsRevK": 13.15
+        },
+        {
+          "day": "2026-11-30",
+          "tvlM": 1002.94,
+          "stablecoinM": 1013.55,
+          "dexVolM": 568.28,
+          "ponsFeesK": 136.86,
+          "ponsRevK": 20.54
+        },
+        {
+          "day": "2026-12-01",
+          "tvlM": 1003.78,
+          "stablecoinM": 1016.44,
+          "dexVolM": 561.12,
+          "ponsFeesK": 124.03,
+          "ponsRevK": 17.25
+        },
+        {
+          "day": "2026-12-02",
+          "tvlM": 1016.99,
+          "stablecoinM": 1024.74,
+          "dexVolM": 490.49,
+          "ponsFeesK": 98.31,
+          "ponsRevK": 12.65
+        },
+        {
+          "day": "2026-12-03",
+          "tvlM": 1012.76,
+          "stablecoinM": 1019.36,
+          "dexVolM": 697.07,
+          "ponsFeesK": 109.66,
+          "ponsRevK": 15.81
+        },
+        {
+          "day": "2026-12-04",
+          "tvlM": 976.68,
+          "stablecoinM": 992.76,
+          "dexVolM": 586.66,
+          "ponsFeesK": 61.92,
+          "ponsRevK": 9.97
+        },
+        {
+          "day": "2026-12-05",
+          "tvlM": 932.67,
+          "stablecoinM": 978.06,
+          "dexVolM": 328.99,
+          "ponsFeesK": 50.57,
+          "ponsRevK": 8.66
+        },
+        {
+          "day": "2026-12-06",
+          "tvlM": 918.85,
+          "stablecoinM": 973.69,
+          "dexVolM": 235.1,
+          "ponsFeesK": 48.03,
+          "ponsRevK": 7.9
+        },
+        {
+          "day": "2026-12-07",
+          "tvlM": 922.27,
+          "stablecoinM": 967.46,
+          "dexVolM": 418.7,
+          "ponsFeesK": 67.8,
+          "ponsRevK": 10.37
+        },
+        {
+          "day": "2026-12-08",
+          "tvlM": 920.17,
+          "stablecoinM": 947.83,
+          "dexVolM": 282.21,
+          "ponsFeesK": 94.23,
+          "ponsRevK": 15.69
+        },
+        {
+          "day": "2026-12-09",
+          "tvlM": 919.17,
+          "stablecoinM": 946.03,
+          "dexVolM": 342.74,
+          "ponsFeesK": 102.3,
+          "ponsRevK": 17.61
+        },
+        {
+          "day": "2026-12-10",
+          "tvlM": 934.99,
+          "stablecoinM": 957.08,
+          "dexVolM": 311.48,
+          "ponsFeesK": 106.57,
+          "ponsRevK": 16.23
+        },
+        {
+          "day": "2026-12-11",
+          "tvlM": 925.01,
+          "stablecoinM": 961.94,
+          "dexVolM": 300.65,
+          "ponsFeesK": 91.49,
+          "ponsRevK": 15.62
+        },
+        {
+          "day": "2026-12-12",
+          "tvlM": 929.4,
+          "stablecoinM": 959.21,
+          "dexVolM": 168.12,
+          "ponsFeesK": 108.14,
+          "ponsRevK": 15.62
+        },
+        {
+          "day": "2026-12-13",
+          "tvlM": 947.54,
+          "stablecoinM": 957.97,
+          "dexVolM": 158.47,
+          "ponsFeesK": 85.63,
+          "ponsRevK": 12.62
+        },
+        {
+          "day": "2026-12-14",
+          "tvlM": 947.05,
+          "stablecoinM": 958.5,
+          "dexVolM": 256.05,
+          "ponsFeesK": 158.55,
+          "ponsRevK": 18.99
+        },
+        {
+          "day": "2026-12-15",
+          "tvlM": 942.19,
+          "stablecoinM": 963.09,
+          "dexVolM": 235.17,
+          "ponsFeesK": 148.29,
+          "ponsRevK": 18.75
+        },
+        {
+          "day": "2026-12-16",
+          "tvlM": 940.98,
+          "stablecoinM": 969.94,
+          "dexVolM": 240.75,
+          "ponsFeesK": 121.63,
+          "ponsRevK": 16.58
+        },
+        {
+          "day": "2026-12-17",
+          "tvlM": 942.57,
+          "stablecoinM": 967.69,
+          "dexVolM": 255.59,
+          "ponsFeesK": 136.3,
+          "ponsRevK": 20.29
+        },
+        {
+          "day": "2026-12-18",
+          "tvlM": 963.07,
+          "stablecoinM": 978.19,
+          "dexVolM": 213.08,
+          "ponsFeesK": 111.03,
+          "ponsRevK": 15.54
+        },
+        {
+          "day": "2026-12-19",
+          "tvlM": 982.05,
+          "stablecoinM": 978.69,
+          "dexVolM": 218.84,
+          "ponsFeesK": 93.55,
+          "ponsRevK": 14.85
+        },
+        {
+          "day": "2026-12-20",
+          "tvlM": 1000.28,
+          "stablecoinM": 979.71,
+          "dexVolM": 212.21,
+          "ponsFeesK": 72.43,
+          "ponsRevK": 10.61
+        },
+        {
+          "day": "2026-12-21",
+          "tvlM": 996.06,
+          "stablecoinM": 979.32,
+          "dexVolM": 218.87,
+          "ponsFeesK": 62.73,
+          "ponsRevK": 9.37
+        }
+      ],
+      "meta": {
+        "ponsMcapM": 103.34,
+        "chainId": 4663,
+        "errors": []
+      },
+      "source": {
+        "label": "DefiLlama（Robinhood Chain / Pons）",
+        "executedAt": "2026-12-21T05:52:00.664540Z",
+        "links": [
+          {
+            "label": "Robinhood Chain",
+            "url": "https://defillama.com/chain/robinhood-chain"
+          },
+          {
+            "label": "Pons 协议页",
+            "url": "https://defillama.com/protocol/pons"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "链上 TVL / 成交与协议收费口径",
+            "detail": "均取自 DefiLlama 公开日线（UTC）。DEX 成交为全链原始成交额，包含潜在低流动性刷量池，解读热度时请结合 Pons 费用与收入交叉验证；末日如未过 UTC 00:00 为截至采集时点的累计值。"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "TVL / 稳定币",
+            "definition": "Robinhood Chain 锁仓总价值与稳定币流通额（百万美元）。"
+          },
+          {
+            "label": "DEX 日成交",
+            "definition": "全链去中心化交易所当日成交总额（百万美元）。"
+          },
+          {
+            "label": "Pons 费用 / 收入",
+            "definition": "Pons 当日产生总手续费与协议净留存收入（千美元）。"
+          }
+        ]
+      }
+    },
+    "rwa_overview": {
+      "rows": [
+        {
+          "day": "2026-09-23",
+          "treasuriesB": 5.921,
+          "goldB": 4.612,
+          "creditB": 1.005,
+          "totalBenchB": 11.538
+        },
+        {
+          "day": "2026-09-24",
+          "treasuriesB": 5.94,
+          "goldB": 4.536,
+          "creditB": 1.003,
+          "totalBenchB": 11.479
+        },
+        {
+          "day": "2026-09-25",
+          "treasuriesB": 5.951,
+          "goldB": 4.506,
+          "creditB": 1.004,
+          "totalBenchB": 11.46
+        },
+        {
+          "day": "2026-09-26",
+          "treasuriesB": 5.964,
+          "goldB": 4.531,
+          "creditB": 1.003,
+          "totalBenchB": 11.498
+        },
+        {
+          "day": "2026-09-27",
+          "treasuriesB": 5.967,
+          "goldB": 4.527,
+          "creditB": 1.003,
+          "totalBenchB": 11.496
+        },
+        {
+          "day": "2026-09-28",
+          "treasuriesB": 5.97,
+          "goldB": 4.505,
+          "creditB": 1.002,
+          "totalBenchB": 11.477
+        },
+        {
+          "day": "2026-09-29",
+          "treasuriesB": 5.973,
+          "goldB": 5.142,
+          "creditB": 1.014,
+          "totalBenchB": 12.129
+        },
+        {
+          "day": "2026-09-30",
+          "treasuriesB": 5.951,
+          "goldB": 5.209,
+          "creditB": 1.01,
+          "totalBenchB": 12.17
+        },
+        {
+          "day": "2026-10-01",
+          "treasuriesB": 5.939,
+          "goldB": 5.174,
+          "creditB": 1.01,
+          "totalBenchB": 12.123
+        },
+        {
+          "day": "2026-10-02",
+          "treasuriesB": 5.939,
+          "goldB": 5.207,
+          "creditB": 1.008,
+          "totalBenchB": 12.154
+        },
+        {
+          "day": "2026-10-03",
+          "treasuriesB": 5.937,
+          "goldB": 5.157,
+          "creditB": 1.007,
+          "totalBenchB": 12.101
+        },
+        {
+          "day": "2026-10-04",
+          "treasuriesB": 5.938,
+          "goldB": 5.155,
+          "creditB": 1.004,
+          "totalBenchB": 12.097
+        },
+        {
+          "day": "2026-10-05",
+          "treasuriesB": 5.936,
+          "goldB": 5.158,
+          "creditB": 1.008,
+          "totalBenchB": 12.103
+        },
+        {
+          "day": "2026-10-06",
+          "treasuriesB": 5.95,
+          "goldB": 5.15,
+          "creditB": 1.016,
+          "totalBenchB": 12.116
+        },
+        {
+          "day": "2026-10-07",
+          "treasuriesB": 6.011,
+          "goldB": 5.186,
+          "creditB": 1.039,
+          "totalBenchB": 12.236
+        },
+        {
+          "day": "2026-10-08",
+          "treasuriesB": 5.98,
+          "goldB": 5.123,
+          "creditB": 1.022,
+          "totalBenchB": 12.126
+        },
+        {
+          "day": "2026-10-09",
+          "treasuriesB": 5.971,
+          "goldB": 5.169,
+          "creditB": 1.025,
+          "totalBenchB": 12.165
+        },
+        {
+          "day": "2026-10-10",
+          "treasuriesB": 5.948,
+          "goldB": 5.222,
+          "creditB": 1.034,
+          "totalBenchB": 12.204
+        },
+        {
+          "day": "2026-10-11",
+          "treasuriesB": 5.969,
+          "goldB": 5.22,
+          "creditB": 1.059,
+          "totalBenchB": 12.248
+        },
+        {
+          "day": "2026-10-12",
+          "treasuriesB": 5.969,
+          "goldB": 5.224,
+          "creditB": 1.058,
+          "totalBenchB": 12.252
+        },
+        {
+          "day": "2026-10-13",
+          "treasuriesB": 5.997,
+          "goldB": 5.202,
+          "creditB": 1.045,
+          "totalBenchB": 12.244
+        },
+        {
+          "day": "2026-10-14",
+          "treasuriesB": 5.974,
+          "goldB": 5.187,
+          "creditB": 1.06,
+          "totalBenchB": 12.221
+        },
+        {
+          "day": "2026-10-15",
+          "treasuriesB": 5.958,
+          "goldB": 5.134,
+          "creditB": 1.058,
+          "totalBenchB": 12.15
+        },
+        {
+          "day": "2026-10-16",
+          "treasuriesB": 6.006,
+          "goldB": 5.187,
+          "creditB": 1.06,
+          "totalBenchB": 12.254
+        },
+        {
+          "day": "2026-10-17",
+          "treasuriesB": 6.004,
+          "goldB": 5.194,
+          "creditB": 1.056,
+          "totalBenchB": 12.254
+        },
+        {
+          "day": "2026-10-18",
+          "treasuriesB": 6.009,
+          "goldB": 5.185,
+          "creditB": 1.053,
+          "totalBenchB": 12.248
+        },
+        {
+          "day": "2026-10-19",
+          "treasuriesB": 6.014,
+          "goldB": 5.216,
+          "creditB": 1.05,
+          "totalBenchB": 12.28
+        },
+        {
+          "day": "2026-10-20",
+          "treasuriesB": 5.982,
+          "goldB": 5.166,
+          "creditB": 1.048,
+          "totalBenchB": 12.196
+        },
+        {
+          "day": "2026-10-21",
+          "treasuriesB": 5.985,
+          "goldB": 5.148,
+          "creditB": 1.046,
+          "totalBenchB": 12.179
+        },
+        {
+          "day": "2026-10-22",
+          "treasuriesB": 5.96,
+          "goldB": 5.156,
+          "creditB": 1.038,
+          "totalBenchB": 12.154
+        },
+        {
+          "day": "2026-10-23",
+          "treasuriesB": 5.972,
+          "goldB": 5.041,
+          "creditB": 1.036,
+          "totalBenchB": 12.049
+        },
+        {
+          "day": "2026-10-24",
+          "treasuriesB": 5.928,
+          "goldB": 5.005,
+          "creditB": 0.988,
+          "totalBenchB": 11.921
+        },
+        {
+          "day": "2026-10-25",
+          "treasuriesB": 5.929,
+          "goldB": 5.005,
+          "creditB": 0.985,
+          "totalBenchB": 11.919
+        },
+        {
+          "day": "2026-10-26",
+          "treasuriesB": 5.932,
+          "goldB": 5.011,
+          "creditB": 0.984,
+          "totalBenchB": 11.927
+        },
+        {
+          "day": "2026-10-27",
+          "treasuriesB": 5.924,
+          "goldB": 5.028,
+          "creditB": 0.984,
+          "totalBenchB": 11.935
+        },
+        {
+          "day": "2026-10-28",
+          "treasuriesB": 5.89,
+          "goldB": 5.094,
+          "creditB": 0.967,
+          "totalBenchB": 11.951
+        },
+        {
+          "day": "2026-10-29",
+          "treasuriesB": 5.82,
+          "goldB": 5.08,
+          "creditB": 0.949,
+          "totalBenchB": 11.849
+        },
+        {
+          "day": "2026-10-30",
+          "treasuriesB": 5.581,
+          "goldB": 5.024,
+          "creditB": 0.936,
+          "totalBenchB": 11.541
+        },
+        {
+          "day": "2026-10-31",
+          "treasuriesB": 5.47,
+          "goldB": 4.877,
+          "creditB": 0.929,
+          "totalBenchB": 11.276
+        },
+        {
+          "day": "2026-11-01",
+          "treasuriesB": 5.484,
+          "goldB": 4.874,
+          "creditB": 0.929,
+          "totalBenchB": 11.288
+        },
+        {
+          "day": "2026-11-02",
+          "treasuriesB": 5.485,
+          "goldB": 4.891,
+          "creditB": 0.929,
+          "totalBenchB": 11.305
+        },
+        {
+          "day": "2026-11-03",
+          "treasuriesB": 5.466,
+          "goldB": 4.948,
+          "creditB": 0.935,
+          "totalBenchB": 11.349
+        },
+        {
+          "day": "2026-11-04",
+          "treasuriesB": 5.431,
+          "goldB": 4.943,
+          "creditB": 0.935,
+          "totalBenchB": 11.309
+        },
+        {
+          "day": "2026-11-05",
+          "treasuriesB": 5.331,
+          "goldB": 5.092,
+          "creditB": 0.927,
+          "totalBenchB": 11.35
+        },
+        {
+          "day": "2026-11-06",
+          "treasuriesB": 5.318,
+          "goldB": 5.118,
+          "creditB": 0.922,
+          "totalBenchB": 11.357
+        },
+        {
+          "day": "2026-11-07",
+          "treasuriesB": 5.171,
+          "goldB": 5.096,
+          "creditB": 0.918,
+          "totalBenchB": 11.185
+        },
+        {
+          "day": "2026-11-08",
+          "treasuriesB": 5.169,
+          "goldB": 5.101,
+          "creditB": 0.908,
+          "totalBenchB": 11.178
+        },
+        {
+          "day": "2026-11-09",
+          "treasuriesB": 5.151,
+          "goldB": 5.085,
+          "creditB": 0.908,
+          "totalBenchB": 11.145
+        },
+        {
+          "day": "2026-11-10",
+          "treasuriesB": 5.046,
+          "goldB": 5.175,
+          "creditB": 0.907,
+          "totalBenchB": 11.128
+        },
+        {
+          "day": "2026-11-11",
+          "treasuriesB": 5.054,
+          "goldB": 5.062,
+          "creditB": 0.906,
+          "totalBenchB": 11.021
+        },
+        {
+          "day": "2026-11-12",
+          "treasuriesB": 5.061,
+          "goldB": 4.989,
+          "creditB": 0.903,
+          "totalBenchB": 10.954
+        },
+        {
+          "day": "2026-11-13",
+          "treasuriesB": 4.968,
+          "goldB": 4.871,
+          "creditB": 0.898,
+          "totalBenchB": 10.737
+        },
+        {
+          "day": "2026-11-14",
+          "treasuriesB": 5.041,
+          "goldB": 4.868,
+          "creditB": 0.891,
+          "totalBenchB": 10.799
+        },
+        {
+          "day": "2026-11-15",
+          "treasuriesB": 5.043,
+          "goldB": 4.775,
+          "creditB": 0.886,
+          "totalBenchB": 10.705
+        },
+        {
+          "day": "2026-11-16",
+          "treasuriesB": 5.052,
+          "goldB": 4.878,
+          "creditB": 0.883,
+          "totalBenchB": 10.813
+        },
+        {
+          "day": "2026-11-17",
+          "treasuriesB": 5.015,
+          "goldB": 4.834,
+          "creditB": 0.875,
+          "totalBenchB": 10.724
+        },
+        {
+          "day": "2026-11-18",
+          "treasuriesB": 5.023,
+          "goldB": 4.821,
+          "creditB": 0.869,
+          "totalBenchB": 10.713
+        },
+        {
+          "day": "2026-11-19",
+          "treasuriesB": 4.992,
+          "goldB": 4.69,
+          "creditB": 0.859,
+          "totalBenchB": 10.54
+        },
+        {
+          "day": "2026-11-20",
+          "treasuriesB": 4.978,
+          "goldB": 4.519,
+          "creditB": 0.759,
+          "totalBenchB": 10.256
+        },
+        {
+          "day": "2026-11-21",
+          "treasuriesB": 4.936,
+          "goldB": 4.437,
+          "creditB": 0.748,
+          "totalBenchB": 10.121
+        },
+        {
+          "day": "2026-11-22",
+          "treasuriesB": 4.95,
+          "goldB": 4.456,
+          "creditB": 0.729,
+          "totalBenchB": 10.135
+        },
+        {
+          "day": "2026-11-23",
+          "treasuriesB": 4.95,
+          "goldB": 4.489,
+          "creditB": 0.728,
+          "totalBenchB": 10.167
+        },
+        {
+          "day": "2026-11-24",
+          "treasuriesB": 4.944,
+          "goldB": 4.548,
+          "creditB": 0.723,
+          "totalBenchB": 10.215
+        },
+        {
+          "day": "2026-11-25",
+          "treasuriesB": 4.95,
+          "goldB": 4.449,
+          "creditB": 0.656,
+          "totalBenchB": 10.055
+        },
+        {
+          "day": "2026-11-26",
+          "treasuriesB": 4.925,
+          "goldB": 4.486,
+          "creditB": 0.613,
+          "totalBenchB": 10.024
+        },
+        {
+          "day": "2026-11-27",
+          "treasuriesB": 4.935,
+          "goldB": 4.472,
+          "creditB": 0.613,
+          "totalBenchB": 10.02
+        },
+        {
+          "day": "2026-11-28",
+          "treasuriesB": 4.923,
+          "goldB": 4.588,
+          "creditB": 0.617,
+          "totalBenchB": 10.128
+        },
+        {
+          "day": "2026-11-29",
+          "treasuriesB": 4.934,
+          "goldB": 4.586,
+          "creditB": 0.615,
+          "totalBenchB": 10.134
+        },
+        {
+          "day": "2026-11-30",
+          "treasuriesB": 4.947,
+          "goldB": 4.626,
+          "creditB": 0.625,
+          "totalBenchB": 10.198
+        },
+        {
+          "day": "2026-12-01",
+          "treasuriesB": 4.938,
+          "goldB": 4.536,
+          "creditB": 0.603,
+          "totalBenchB": 10.077
+        },
+        {
+          "day": "2026-12-02",
+          "treasuriesB": 4.931,
+          "goldB": 4.51,
+          "creditB": 0.602,
+          "totalBenchB": 10.044
+        },
+        {
+          "day": "2026-12-03",
+          "treasuriesB": 4.918,
+          "goldB": 4.563,
+          "creditB": 0.604,
+          "totalBenchB": 10.085
+        },
+        {
+          "day": "2026-12-04",
+          "treasuriesB": 4.957,
+          "goldB": 4.661,
+          "creditB": 0.596,
+          "totalBenchB": 10.214
+        },
+        {
+          "day": "2026-12-05",
+          "treasuriesB": 5.028,
+          "goldB": 4.708,
+          "creditB": 0.592,
+          "totalBenchB": 10.329
+        },
+        {
+          "day": "2026-12-06",
+          "treasuriesB": 5.166,
+          "goldB": 4.709,
+          "creditB": 0.598,
+          "totalBenchB": 10.473
+        },
+        {
+          "day": "2026-12-07",
+          "treasuriesB": 5.158,
+          "goldB": 4.747,
+          "creditB": 0.598,
+          "totalBenchB": 10.504
+        },
+        {
+          "day": "2026-12-08",
+          "treasuriesB": 5.302,
+          "goldB": 4.716,
+          "creditB": 0.6,
+          "totalBenchB": 10.618
+        },
+        {
+          "day": "2026-12-09",
+          "treasuriesB": 5.455,
+          "goldB": 4.666,
+          "creditB": 0.598,
+          "totalBenchB": 10.718
+        },
+        {
+          "day": "2026-12-10",
+          "treasuriesB": 5.494,
+          "goldB": 4.752,
+          "creditB": 0.605,
+          "totalBenchB": 10.851
+        },
+        {
+          "day": "2026-12-11",
+          "treasuriesB": 5.572,
+          "goldB": 4.551,
+          "creditB": 0.608,
+          "totalBenchB": 10.732
+        },
+        {
+          "day": "2026-12-12",
+          "treasuriesB": 5.531,
+          "goldB": 4.615,
+          "creditB": 0.608,
+          "totalBenchB": 10.754
+        },
+        {
+          "day": "2026-12-13",
+          "treasuriesB": 5.536,
+          "goldB": 4.619,
+          "creditB": 0.61,
+          "totalBenchB": 10.764
+        },
+        {
+          "day": "2026-12-14",
+          "treasuriesB": 5.538,
+          "goldB": 4.63,
+          "creditB": 0.612,
+          "totalBenchB": 10.781
+        },
+        {
+          "day": "2026-12-15",
+          "treasuriesB": 5.592,
+          "goldB": 4.545,
+          "creditB": 0.602,
+          "totalBenchB": 10.739
+        },
+        {
+          "day": "2026-12-16",
+          "treasuriesB": 5.722,
+          "goldB": 4.584,
+          "creditB": 0.609,
+          "totalBenchB": 10.915
+        },
+        {
+          "day": "2026-12-17",
+          "treasuriesB": 5.786,
+          "goldB": 4.536,
+          "creditB": 0.61,
+          "totalBenchB": 10.932
+        },
+        {
+          "day": "2026-12-18",
+          "treasuriesB": 5.78,
+          "goldB": 4.571,
+          "creditB": 0.619,
+          "totalBenchB": 10.969
+        },
+        {
+          "day": "2026-12-19",
+          "treasuriesB": 5.827,
+          "goldB": 4.526,
+          "creditB": 0.645,
+          "totalBenchB": 10.998
+        },
+        {
+          "day": "2026-12-20",
+          "treasuriesB": 5.837,
+          "goldB": 4.53,
+          "creditB": 0.646,
+          "totalBenchB": 11.013
+        },
+        {
+          "day": "2026-12-21",
+          "treasuriesB": 5.837,
+          "goldB": 4.531,
+          "creditB": 0.647,
+          "totalBenchB": 11.015
+        }
+      ],
+      "benchDaily": [
+        {
+          "day": "2026-09-23",
+          "treasuriesB": 5.921,
+          "goldB": 4.612,
+          "creditB": 1.005,
+          "totalBenchB": 11.538
+        },
+        {
+          "day": "2026-09-24",
+          "treasuriesB": 5.94,
+          "goldB": 4.536,
+          "creditB": 1.003,
+          "totalBenchB": 11.479
+        },
+        {
+          "day": "2026-09-25",
+          "treasuriesB": 5.951,
+          "goldB": 4.506,
+          "creditB": 1.004,
+          "totalBenchB": 11.46
+        },
+        {
+          "day": "2026-09-26",
+          "treasuriesB": 5.964,
+          "goldB": 4.531,
+          "creditB": 1.003,
+          "totalBenchB": 11.498
+        },
+        {
+          "day": "2026-09-27",
+          "treasuriesB": 5.967,
+          "goldB": 4.527,
+          "creditB": 1.003,
+          "totalBenchB": 11.496
+        },
+        {
+          "day": "2026-09-28",
+          "treasuriesB": 5.97,
+          "goldB": 4.505,
+          "creditB": 1.002,
+          "totalBenchB": 11.477
+        },
+        {
+          "day": "2026-09-29",
+          "treasuriesB": 5.973,
+          "goldB": 5.142,
+          "creditB": 1.014,
+          "totalBenchB": 12.129
+        },
+        {
+          "day": "2026-09-30",
+          "treasuriesB": 5.951,
+          "goldB": 5.209,
+          "creditB": 1.01,
+          "totalBenchB": 12.17
+        },
+        {
+          "day": "2026-10-01",
+          "treasuriesB": 5.939,
+          "goldB": 5.174,
+          "creditB": 1.01,
+          "totalBenchB": 12.123
+        },
+        {
+          "day": "2026-10-02",
+          "treasuriesB": 5.939,
+          "goldB": 5.207,
+          "creditB": 1.008,
+          "totalBenchB": 12.154
+        },
+        {
+          "day": "2026-10-03",
+          "treasuriesB": 5.937,
+          "goldB": 5.157,
+          "creditB": 1.007,
+          "totalBenchB": 12.101
+        },
+        {
+          "day": "2026-10-04",
+          "treasuriesB": 5.938,
+          "goldB": 5.155,
+          "creditB": 1.004,
+          "totalBenchB": 12.097
+        },
+        {
+          "day": "2026-10-05",
+          "treasuriesB": 5.936,
+          "goldB": 5.158,
+          "creditB": 1.008,
+          "totalBenchB": 12.103
+        },
+        {
+          "day": "2026-10-06",
+          "treasuriesB": 5.95,
+          "goldB": 5.15,
+          "creditB": 1.016,
+          "totalBenchB": 12.116
+        },
+        {
+          "day": "2026-10-07",
+          "treasuriesB": 6.011,
+          "goldB": 5.186,
+          "creditB": 1.039,
+          "totalBenchB": 12.236
+        },
+        {
+          "day": "2026-10-08",
+          "treasuriesB": 5.98,
+          "goldB": 5.123,
+          "creditB": 1.022,
+          "totalBenchB": 12.126
+        },
+        {
+          "day": "2026-10-09",
+          "treasuriesB": 5.971,
+          "goldB": 5.169,
+          "creditB": 1.025,
+          "totalBenchB": 12.165
+        },
+        {
+          "day": "2026-10-10",
+          "treasuriesB": 5.948,
+          "goldB": 5.222,
+          "creditB": 1.034,
+          "totalBenchB": 12.204
+        },
+        {
+          "day": "2026-10-11",
+          "treasuriesB": 5.969,
+          "goldB": 5.22,
+          "creditB": 1.059,
+          "totalBenchB": 12.248
+        },
+        {
+          "day": "2026-10-12",
+          "treasuriesB": 5.969,
+          "goldB": 5.224,
+          "creditB": 1.058,
+          "totalBenchB": 12.252
+        },
+        {
+          "day": "2026-10-13",
+          "treasuriesB": 5.997,
+          "goldB": 5.202,
+          "creditB": 1.045,
+          "totalBenchB": 12.244
+        },
+        {
+          "day": "2026-10-14",
+          "treasuriesB": 5.974,
+          "goldB": 5.187,
+          "creditB": 1.06,
+          "totalBenchB": 12.221
+        },
+        {
+          "day": "2026-10-15",
+          "treasuriesB": 5.958,
+          "goldB": 5.134,
+          "creditB": 1.058,
+          "totalBenchB": 12.15
+        },
+        {
+          "day": "2026-10-16",
+          "treasuriesB": 6.006,
+          "goldB": 5.187,
+          "creditB": 1.06,
+          "totalBenchB": 12.254
+        },
+        {
+          "day": "2026-10-17",
+          "treasuriesB": 6.004,
+          "goldB": 5.194,
+          "creditB": 1.056,
+          "totalBenchB": 12.254
+        },
+        {
+          "day": "2026-10-18",
+          "treasuriesB": 6.009,
+          "goldB": 5.185,
+          "creditB": 1.053,
+          "totalBenchB": 12.248
+        },
+        {
+          "day": "2026-10-19",
+          "treasuriesB": 6.014,
+          "goldB": 5.216,
+          "creditB": 1.05,
+          "totalBenchB": 12.28
+        },
+        {
+          "day": "2026-10-20",
+          "treasuriesB": 5.982,
+          "goldB": 5.166,
+          "creditB": 1.048,
+          "totalBenchB": 12.196
+        },
+        {
+          "day": "2026-10-21",
+          "treasuriesB": 5.985,
+          "goldB": 5.148,
+          "creditB": 1.046,
+          "totalBenchB": 12.179
+        },
+        {
+          "day": "2026-10-22",
+          "treasuriesB": 5.96,
+          "goldB": 5.156,
+          "creditB": 1.038,
+          "totalBenchB": 12.154
+        },
+        {
+          "day": "2026-10-23",
+          "treasuriesB": 5.972,
+          "goldB": 5.041,
+          "creditB": 1.036,
+          "totalBenchB": 12.049
+        },
+        {
+          "day": "2026-10-24",
+          "treasuriesB": 5.928,
+          "goldB": 5.005,
+          "creditB": 0.988,
+          "totalBenchB": 11.921
+        },
+        {
+          "day": "2026-10-25",
+          "treasuriesB": 5.929,
+          "goldB": 5.005,
+          "creditB": 0.985,
+          "totalBenchB": 11.919
+        },
+        {
+          "day": "2026-10-26",
+          "treasuriesB": 5.932,
+          "goldB": 5.011,
+          "creditB": 0.984,
+          "totalBenchB": 11.927
+        },
+        {
+          "day": "2026-10-27",
+          "treasuriesB": 5.924,
+          "goldB": 5.028,
+          "creditB": 0.984,
+          "totalBenchB": 11.935
+        },
+        {
+          "day": "2026-10-28",
+          "treasuriesB": 5.89,
+          "goldB": 5.094,
+          "creditB": 0.967,
+          "totalBenchB": 11.951
+        },
+        {
+          "day": "2026-10-29",
+          "treasuriesB": 5.82,
+          "goldB": 5.08,
+          "creditB": 0.949,
+          "totalBenchB": 11.849
+        },
+        {
+          "day": "2026-10-30",
+          "treasuriesB": 5.581,
+          "goldB": 5.024,
+          "creditB": 0.936,
+          "totalBenchB": 11.541
+        },
+        {
+          "day": "2026-10-31",
+          "treasuriesB": 5.47,
+          "goldB": 4.877,
+          "creditB": 0.929,
+          "totalBenchB": 11.276
+        },
+        {
+          "day": "2026-11-01",
+          "treasuriesB": 5.484,
+          "goldB": 4.874,
+          "creditB": 0.929,
+          "totalBenchB": 11.288
+        },
+        {
+          "day": "2026-11-02",
+          "treasuriesB": 5.485,
+          "goldB": 4.891,
+          "creditB": 0.929,
+          "totalBenchB": 11.305
+        },
+        {
+          "day": "2026-11-03",
+          "treasuriesB": 5.466,
+          "goldB": 4.948,
+          "creditB": 0.935,
+          "totalBenchB": 11.349
+        },
+        {
+          "day": "2026-11-04",
+          "treasuriesB": 5.431,
+          "goldB": 4.943,
+          "creditB": 0.935,
+          "totalBenchB": 11.309
+        },
+        {
+          "day": "2026-11-05",
+          "treasuriesB": 5.331,
+          "goldB": 5.092,
+          "creditB": 0.927,
+          "totalBenchB": 11.35
+        },
+        {
+          "day": "2026-11-06",
+          "treasuriesB": 5.318,
+          "goldB": 5.118,
+          "creditB": 0.922,
+          "totalBenchB": 11.357
+        },
+        {
+          "day": "2026-11-07",
+          "treasuriesB": 5.171,
+          "goldB": 5.096,
+          "creditB": 0.918,
+          "totalBenchB": 11.185
+        },
+        {
+          "day": "2026-11-08",
+          "treasuriesB": 5.169,
+          "goldB": 5.101,
+          "creditB": 0.908,
+          "totalBenchB": 11.178
+        },
+        {
+          "day": "2026-11-09",
+          "treasuriesB": 5.151,
+          "goldB": 5.085,
+          "creditB": 0.908,
+          "totalBenchB": 11.145
+        },
+        {
+          "day": "2026-11-10",
+          "treasuriesB": 5.046,
+          "goldB": 5.175,
+          "creditB": 0.907,
+          "totalBenchB": 11.128
+        },
+        {
+          "day": "2026-11-11",
+          "treasuriesB": 5.054,
+          "goldB": 5.062,
+          "creditB": 0.906,
+          "totalBenchB": 11.021
+        },
+        {
+          "day": "2026-11-12",
+          "treasuriesB": 5.061,
+          "goldB": 4.989,
+          "creditB": 0.903,
+          "totalBenchB": 10.954
+        },
+        {
+          "day": "2026-11-13",
+          "treasuriesB": 4.968,
+          "goldB": 4.871,
+          "creditB": 0.898,
+          "totalBenchB": 10.737
+        },
+        {
+          "day": "2026-11-14",
+          "treasuriesB": 5.041,
+          "goldB": 4.868,
+          "creditB": 0.891,
+          "totalBenchB": 10.799
+        },
+        {
+          "day": "2026-11-15",
+          "treasuriesB": 5.043,
+          "goldB": 4.775,
+          "creditB": 0.886,
+          "totalBenchB": 10.705
+        },
+        {
+          "day": "2026-11-16",
+          "treasuriesB": 5.052,
+          "goldB": 4.878,
+          "creditB": 0.883,
+          "totalBenchB": 10.813
+        },
+        {
+          "day": "2026-11-17",
+          "treasuriesB": 5.015,
+          "goldB": 4.834,
+          "creditB": 0.875,
+          "totalBenchB": 10.724
+        },
+        {
+          "day": "2026-11-18",
+          "treasuriesB": 5.023,
+          "goldB": 4.821,
+          "creditB": 0.869,
+          "totalBenchB": 10.713
+        },
+        {
+          "day": "2026-11-19",
+          "treasuriesB": 4.992,
+          "goldB": 4.69,
+          "creditB": 0.859,
+          "totalBenchB": 10.54
+        },
+        {
+          "day": "2026-11-20",
+          "treasuriesB": 4.978,
+          "goldB": 4.519,
+          "creditB": 0.759,
+          "totalBenchB": 10.256
+        },
+        {
+          "day": "2026-11-21",
+          "treasuriesB": 4.936,
+          "goldB": 4.437,
+          "creditB": 0.748,
+          "totalBenchB": 10.121
+        },
+        {
+          "day": "2026-11-22",
+          "treasuriesB": 4.95,
+          "goldB": 4.456,
+          "creditB": 0.729,
+          "totalBenchB": 10.135
+        },
+        {
+          "day": "2026-11-23",
+          "treasuriesB": 4.95,
+          "goldB": 4.489,
+          "creditB": 0.728,
+          "totalBenchB": 10.167
+        },
+        {
+          "day": "2026-11-24",
+          "treasuriesB": 4.944,
+          "goldB": 4.548,
+          "creditB": 0.723,
+          "totalBenchB": 10.215
+        },
+        {
+          "day": "2026-11-25",
+          "treasuriesB": 4.95,
+          "goldB": 4.449,
+          "creditB": 0.656,
+          "totalBenchB": 10.055
+        },
+        {
+          "day": "2026-11-26",
+          "treasuriesB": 4.925,
+          "goldB": 4.486,
+          "creditB": 0.613,
+          "totalBenchB": 10.024
+        },
+        {
+          "day": "2026-11-27",
+          "treasuriesB": 4.935,
+          "goldB": 4.472,
+          "creditB": 0.613,
+          "totalBenchB": 10.02
+        },
+        {
+          "day": "2026-11-28",
+          "treasuriesB": 4.923,
+          "goldB": 4.588,
+          "creditB": 0.617,
+          "totalBenchB": 10.128
+        },
+        {
+          "day": "2026-11-29",
+          "treasuriesB": 4.934,
+          "goldB": 4.586,
+          "creditB": 0.615,
+          "totalBenchB": 10.134
+        },
+        {
+          "day": "2026-11-30",
+          "treasuriesB": 4.947,
+          "goldB": 4.626,
+          "creditB": 0.625,
+          "totalBenchB": 10.198
+        },
+        {
+          "day": "2026-12-01",
+          "treasuriesB": 4.938,
+          "goldB": 4.536,
+          "creditB": 0.603,
+          "totalBenchB": 10.077
+        },
+        {
+          "day": "2026-12-02",
+          "treasuriesB": 4.931,
+          "goldB": 4.51,
+          "creditB": 0.602,
+          "totalBenchB": 10.044
+        },
+        {
+          "day": "2026-12-03",
+          "treasuriesB": 4.918,
+          "goldB": 4.563,
+          "creditB": 0.604,
+          "totalBenchB": 10.085
+        },
+        {
+          "day": "2026-12-04",
+          "treasuriesB": 4.957,
+          "goldB": 4.661,
+          "creditB": 0.596,
+          "totalBenchB": 10.214
+        },
+        {
+          "day": "2026-12-05",
+          "treasuriesB": 5.028,
+          "goldB": 4.708,
+          "creditB": 0.592,
+          "totalBenchB": 10.329
+        },
+        {
+          "day": "2026-12-06",
+          "treasuriesB": 5.166,
+          "goldB": 4.709,
+          "creditB": 0.598,
+          "totalBenchB": 10.473
+        },
+        {
+          "day": "2026-12-07",
+          "treasuriesB": 5.158,
+          "goldB": 4.747,
+          "creditB": 0.598,
+          "totalBenchB": 10.504
+        },
+        {
+          "day": "2026-12-08",
+          "treasuriesB": 5.302,
+          "goldB": 4.716,
+          "creditB": 0.6,
+          "totalBenchB": 10.618
+        },
+        {
+          "day": "2026-12-09",
+          "treasuriesB": 5.455,
+          "goldB": 4.666,
+          "creditB": 0.598,
+          "totalBenchB": 10.718
+        },
+        {
+          "day": "2026-12-10",
+          "treasuriesB": 5.494,
+          "goldB": 4.752,
+          "creditB": 0.605,
+          "totalBenchB": 10.851
+        },
+        {
+          "day": "2026-12-11",
+          "treasuriesB": 5.572,
+          "goldB": 4.551,
+          "creditB": 0.608,
+          "totalBenchB": 10.732
+        },
+        {
+          "day": "2026-12-12",
+          "treasuriesB": 5.531,
+          "goldB": 4.615,
+          "creditB": 0.608,
+          "totalBenchB": 10.754
+        },
+        {
+          "day": "2026-12-13",
+          "treasuriesB": 5.536,
+          "goldB": 4.619,
+          "creditB": 0.61,
+          "totalBenchB": 10.764
+        },
+        {
+          "day": "2026-12-14",
+          "treasuriesB": 5.538,
+          "goldB": 4.63,
+          "creditB": 0.612,
+          "totalBenchB": 10.781
+        },
+        {
+          "day": "2026-12-15",
+          "treasuriesB": 5.592,
+          "goldB": 4.545,
+          "creditB": 0.602,
+          "totalBenchB": 10.739
+        },
+        {
+          "day": "2026-12-16",
+          "treasuriesB": 5.722,
+          "goldB": 4.584,
+          "creditB": 0.609,
+          "totalBenchB": 10.915
+        },
+        {
+          "day": "2026-12-17",
+          "treasuriesB": 5.786,
+          "goldB": 4.536,
+          "creditB": 0.61,
+          "totalBenchB": 10.932
+        },
+        {
+          "day": "2026-12-18",
+          "treasuriesB": 5.78,
+          "goldB": 4.571,
+          "creditB": 0.619,
+          "totalBenchB": 10.969
+        },
+        {
+          "day": "2026-12-19",
+          "treasuriesB": 5.827,
+          "goldB": 4.526,
+          "creditB": 0.645,
+          "totalBenchB": 10.998
+        },
+        {
+          "day": "2026-12-20",
+          "treasuriesB": 5.837,
+          "goldB": 4.53,
+          "creditB": 0.646,
+          "totalBenchB": 11.013
+        },
+        {
+          "day": "2026-12-21",
+          "treasuriesB": 5.837,
+          "goldB": 4.531,
+          "creditB": 0.647,
+          "totalBenchB": 11.015
+        }
+      ],
+      "benchTable": [
+        {
+          "symbol": "XAUT",
+          "name": "Tether Gold",
+          "bucket": "代币化黄金",
+          "mcapM": 2946.34,
+          "chg7dPct": -2.0,
+          "chg30dPct": 3.16,
+          "asOf": "2026-12-21",
+          "sharePct": 26.7
+        },
+        {
+          "symbol": "USDY",
+          "name": "Ondo USDY",
+          "bucket": "美债货基",
+          "mcapM": 2381.6,
+          "chg7dPct": 0.82,
+          "chg30dPct": 0.52,
+          "asOf": "2026-12-21",
+          "sharePct": 21.6
+        },
+        {
+          "symbol": "BUIDL",
+          "name": "BlackRock BUIDL",
+          "bucket": "美债货基",
+          "mcapM": 2380.89,
+          "chg7dPct": 14.22,
+          "chg30dPct": 53.26,
+          "asOf": "2026-12-21",
+          "sharePct": 21.6
+        },
+        {
+          "symbol": "PAXG",
+          "name": "PAX Gold",
+          "bucket": "代币化黄金",
+          "mcapM": 1584.67,
+          "chg7dPct": -2.43,
+          "chg30dPct": 0.26,
+          "asOf": "2026-12-21",
+          "sharePct": 14.4
+        },
+        {
+          "symbol": "USTB",
+          "name": "Superstate USTB",
+          "bucket": "美债货基",
+          "mcapM": 760.97,
+          "chg7dPct": -0.1,
+          "chg30dPct": 12.9,
+          "asOf": "2026-12-21",
+          "sharePct": 6.9
+        },
+        {
+          "symbol": "SYRUPUSDC",
+          "name": "Maple syrupUSDC",
+          "bucket": "链上信贷",
+          "mcapM": 646.88,
+          "chg7dPct": 5.63,
+          "chg30dPct": -13.58,
+          "asOf": "2026-12-21",
+          "sharePct": 5.9
+        },
+        {
+          "symbol": "OUSG",
+          "name": "Ondo OUSG",
+          "bucket": "美债货基",
+          "mcapM": 297.71,
+          "chg7dPct": -4.96,
+          "chg30dPct": -5.04,
+          "asOf": "2026-12-21",
+          "sharePct": 2.7
+        },
+        {
+          "symbol": "JTRSY",
+          "name": "Janus Anemoy JTRSY",
+          "bucket": "美债货基",
+          "mcapM": 16.31,
+          "chg7dPct": -2.93,
+          "chg30dPct": -37.1,
+          "asOf": "2026-12-21",
+          "sharePct": 0.1
+        }
+      ],
+      "defiRwaDaily": [
+        {
+          "day": "2026-09-23",
+          "top8TvlB": 1.815
+        },
+        {
+          "day": "2026-09-24",
+          "top8TvlB": 1.826
+        },
+        {
+          "day": "2026-09-25",
+          "top8TvlB": 1.831
+        },
+        {
+          "day": "2026-09-26",
+          "top8TvlB": 1.826
+        },
+        {
+          "day": "2026-09-27",
+          "top8TvlB": 1.841
+        },
+        {
+          "day": "2026-09-28",
+          "top8TvlB": 1.844
+        },
+        {
+          "day": "2026-09-29",
+          "top8TvlB": 1.854
+        },
+        {
+          "day": "2026-09-30",
+          "top8TvlB": 1.851
+        },
+        {
+          "day": "2026-10-01",
+          "top8TvlB": 1.839
+        },
+        {
+          "day": "2026-10-02",
+          "top8TvlB": 1.858
+        },
+        {
+          "day": "2026-10-03",
+          "top8TvlB": 1.888
+        },
+        {
+          "day": "2026-10-04",
+          "top8TvlB": 1.889
+        },
+        {
+          "day": "2026-10-05",
+          "top8TvlB": 1.895
+        },
+        {
+          "day": "2026-10-06",
+          "top8TvlB": 1.89
+        },
+        {
+          "day": "2026-10-07",
+          "top8TvlB": 1.89
+        },
+        {
+          "day": "2026-10-08",
+          "top8TvlB": 1.859
+        },
+        {
+          "day": "2026-10-09",
+          "top8TvlB": 1.865
+        },
+        {
+          "day": "2026-10-10",
+          "top8TvlB": 1.871
+        },
+        {
+          "day": "2026-10-11",
+          "top8TvlB": 1.875
+        },
+        {
+          "day": "2026-10-12",
+          "top8TvlB": 1.877
+        },
+        {
+          "day": "2026-10-13",
+          "top8TvlB": 1.887
+        },
+        {
+          "day": "2026-10-14",
+          "top8TvlB": 1.902
+        },
+        {
+          "day": "2026-10-15",
+          "top8TvlB": 1.925
+        },
+        {
+          "day": "2026-10-16",
+          "top8TvlB": 1.934
+        },
+        {
+          "day": "2026-10-17",
+          "top8TvlB": 1.935
+        },
+        {
+          "day": "2026-10-18",
+          "top8TvlB": 1.942
+        },
+        {
+          "day": "2026-10-19",
+          "top8TvlB": 1.945
+        },
+        {
+          "day": "2026-10-20",
+          "top8TvlB": 1.945
+        },
+        {
+          "day": "2026-10-21",
+          "top8TvlB": 1.932
+        },
+        {
+          "day": "2026-10-22",
+          "top8TvlB": 1.917
+        },
+        {
+          "day": "2026-10-23",
+          "top8TvlB": 1.914
+        },
+        {
+          "day": "2026-10-24",
+          "top8TvlB": 1.907
+        },
+        {
+          "day": "2026-10-25",
+          "top8TvlB": 1.913
+        },
+        {
+          "day": "2026-10-26",
+          "top8TvlB": 1.915
+        },
+        {
+          "day": "2026-10-27",
+          "top8TvlB": 1.924
+        },
+        {
+          "day": "2026-10-28",
+          "top8TvlB": 1.925
+        },
+        {
+          "day": "2026-10-29",
+          "top8TvlB": 1.919
+        },
+        {
+          "day": "2026-10-30",
+          "top8TvlB": 1.918
+        },
+        {
+          "day": "2026-10-31",
+          "top8TvlB": 1.935
+        },
+        {
+          "day": "2026-11-01",
+          "top8TvlB": 1.936
+        },
+        {
+          "day": "2026-11-02",
+          "top8TvlB": 1.935
+        },
+        {
+          "day": "2026-11-03",
+          "top8TvlB": 1.934
+        },
+        {
+          "day": "2026-11-04",
+          "top8TvlB": 1.907
+        },
+        {
+          "day": "2026-11-05",
+          "top8TvlB": 1.847
+        },
+        {
+          "day": "2026-11-06",
+          "top8TvlB": 1.848
+        },
+        {
+          "day": "2026-11-07",
+          "top8TvlB": 1.855
+        },
+        {
+          "day": "2026-11-08",
+          "top8TvlB": 1.855
+        },
+        {
+          "day": "2026-11-09",
+          "top8TvlB": 1.857
+        },
+        {
+          "day": "2026-11-10",
+          "top8TvlB": 1.858
+        },
+        {
+          "day": "2026-11-11",
+          "top8TvlB": 1.857
+        },
+        {
+          "day": "2026-11-12",
+          "top8TvlB": 1.854
+        },
+        {
+          "day": "2026-11-13",
+          "top8TvlB": 1.755
+        },
+        {
+          "day": "2026-11-14",
+          "top8TvlB": 1.777
+        },
+        {
+          "day": "2026-11-15",
+          "top8TvlB": 1.762
+        },
+        {
+          "day": "2026-11-16",
+          "top8TvlB": 1.753
+        },
+        {
+          "day": "2026-11-17",
+          "top8TvlB": 1.742
+        },
+        {
+          "day": "2026-11-18",
+          "top8TvlB": 1.732
+        },
+        {
+          "day": "2026-11-19",
+          "top8TvlB": 1.72
+        },
+        {
+          "day": "2026-11-20",
+          "top8TvlB": 1.741
+        },
+        {
+          "day": "2026-11-21",
+          "top8TvlB": 1.715
+        },
+        {
+          "day": "2026-11-22",
+          "top8TvlB": 1.7
+        },
+        {
+          "day": "2026-11-23",
+          "top8TvlB": 1.7
+        },
+        {
+          "day": "2026-11-24",
+          "top8TvlB": 1.7
+        },
+        {
+          "day": "2026-11-25",
+          "top8TvlB": 1.712
+        },
+        {
+          "day": "2026-11-26",
+          "top8TvlB": 1.697
+        },
+        {
+          "day": "2026-11-27",
+          "top8TvlB": 1.732
+        },
+        {
+          "day": "2026-11-28",
+          "top8TvlB": 1.715
+        },
+        {
+          "day": "2026-11-29",
+          "top8TvlB": 1.694
+        },
+        {
+          "day": "2026-11-30",
+          "top8TvlB": 1.694
+        },
+        {
+          "day": "2026-12-01",
+          "top8TvlB": 1.697
+        },
+        {
+          "day": "2026-12-02",
+          "top8TvlB": 1.774
+        },
+        {
+          "day": "2026-12-03",
+          "top8TvlB": 1.781
+        },
+        {
+          "day": "2026-12-04",
+          "top8TvlB": 1.767
+        },
+        {
+          "day": "2026-12-05",
+          "top8TvlB": 1.727
+        },
+        {
+          "day": "2026-12-06",
+          "top8TvlB": 1.702
+        },
+        {
+          "day": "2026-12-07",
+          "top8TvlB": 1.7
+        },
+        {
+          "day": "2026-12-08",
+          "top8TvlB": 1.7
+        },
+        {
+          "day": "2026-12-09",
+          "top8TvlB": 1.721
+        },
+        {
+          "day": "2026-12-10",
+          "top8TvlB": 1.719
+        },
+        {
+          "day": "2026-12-11",
+          "top8TvlB": 1.636
+        },
+        {
+          "day": "2026-12-12",
+          "top8TvlB": 1.612
+        },
+        {
+          "day": "2026-12-13",
+          "top8TvlB": 1.58
+        },
+        {
+          "day": "2026-12-14",
+          "top8TvlB": 1.6
+        },
+        {
+          "day": "2026-12-15",
+          "top8TvlB": 1.59
+        },
+        {
+          "day": "2026-12-16",
+          "top8TvlB": 1.587
+        },
+        {
+          "day": "2026-12-17",
+          "top8TvlB": 1.59
+        },
+        {
+          "day": "2026-12-18",
+          "top8TvlB": 1.585
+        },
+        {
+          "day": "2026-12-19",
+          "top8TvlB": 1.59
+        },
+        {
+          "day": "2026-12-20",
+          "top8TvlB": 1.591
+        },
+        {
+          "day": "2026-12-21",
+          "top8TvlB": 1.592
+        }
+      ],
+      "defiRwaTop": [
+        {
+          "name": "Huma",
+          "slug": "huma",
+          "tvlM": 379.53,
+          "chg1dPct": 0.01,
+          "chg7dPct": 2.02,
+          "chains": "Solana, Ethereum, Stellar"
+        },
+        {
+          "name": "Ethena USDtb",
+          "slug": "ethena-usdtb",
+          "tvlM": 337.89,
+          "chg1dPct": 0.01,
+          "chg7dPct": -3.62,
+          "chains": "Ethereum, Solana"
+        },
+        {
+          "name": "Re",
+          "slug": "re",
+          "tvlM": 269.34,
+          "chg1dPct": 0.01,
+          "chg7dPct": -0.45,
+          "chains": "Ethereum, Base, Arbitrum"
+        },
+        {
+          "name": "RealT Tokens",
+          "slug": "realt-tokens",
+          "tvlM": 155.08,
+          "chg1dPct": 0.01,
+          "chg7dPct": 0.01,
+          "chains": "xDai"
+        },
+        {
+          "name": "Theo Network thUSD",
+          "slug": "theo-network-thusd",
+          "tvlM": 127.71,
+          "chg1dPct": 0.0,
+          "chg7dPct": -0.58,
+          "chains": "Ethereum"
+        },
+        {
+          "name": "R25",
+          "slug": "r25",
+          "tvlM": 110.64,
+          "chg1dPct": 0.08,
+          "chg7dPct": -0.01,
+          "chains": "Pharos, Sui"
+        },
+        {
+          "name": "Valos",
+          "slug": "valos",
+          "tvlM": 106.85,
+          "chg1dPct": 0.03,
+          "chg7dPct": -0.05,
+          "chains": "Monad"
+        },
+        {
+          "name": "Ember",
+          "slug": "ember",
+          "tvlM": 104.72,
+          "chg1dPct": 0.13,
+          "chg7dPct": -0.93,
+          "chains": "Ethereum, Sui, Base"
+        },
+        {
+          "name": "Lofty",
+          "slug": "lofty",
+          "tvlM": 101.49,
+          "chg1dPct": 0.0,
+          "chg7dPct": -0.0,
+          "chains": "Algorand"
+        },
+        {
+          "name": "Frax USD",
+          "slug": "frax-usd",
+          "tvlM": 86.74,
+          "chg1dPct": 0.45,
+          "chg7dPct": 0.89,
+          "chains": "Ethereum"
+        }
+      ],
+      "meta": {
+        "benchTotalB": 11.015,
+        "defiRwaTotalM": 2188.45,
+        "defiRwaCount": 199,
+        "errors": []
+      },
+      "source": {
+        "label": "CoinGecko + DefiLlama（双轨 RWA）",
+        "executedAt": "2026-12-21T05:52:17.346719Z",
+        "links": [
+          {
+            "label": "DefiLlama RWA",
+            "url": "https://defillama.com/rwa"
+          },
+          {
+            "label": "RWA.xyz 参照",
+            "url": "https://app.rwa.xyz/"
+          }
+        ],
+        "evidenceFlow": [
+          {
+            "title": "为什么分双轨展示",
+            "detail": "DefiLlama 免费协议接口的 category=RWA 仅计入活跃 DeFi 池 TVL（不含 BlackRock BUIDL、Ondo Global Markets 等发行市值）；因此轨道一单列 8 大标杆代币化资产市值（美债货基 + 代币化黄金 + 链上信贷，不含治理币 ONDO），轨道二展示活跃 DeFi RWA TVL 及 Top 8 合计曲线。"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "轨道一 · 标杆市值",
+            "definition": "BUIDL / USDY / USTB / OUSG / JTRSY + XAUT / PAXG + syrupUSDC 流通市值合计（十亿美元）。"
+          },
+          {
+            "label": "轨道二 · 活跃 DeFi TVL",
+            "definition": "DefiLlama category=RWA 协议锁仓总值（百万美元；趋势图取当前 Top 8 协议历史合计）。"
           }
         ]
       }
