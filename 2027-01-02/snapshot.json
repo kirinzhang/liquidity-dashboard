@@ -51275,17 +51275,17 @@
         {
           "day": "2026-12-31",
           "h100Sd": 3.14,
-          "h100Ornn": null,
+          "h100Ornn": 2.59,
           "b200Sd": 7.43,
-          "b200Ornn": null,
+          "b200Ornn": 7.63,
           "b300Sd": 8.72,
-          "b300Ornn": null,
+          "b300Ornn": 9.34,
           "sdllmtk": null
         }
       ],
       "source": {
-        "label": "Silicon Data / Ornn OCPI（本次未刷新，见各列日期）",
-        "executedAt": "2027-01-01T01:04:28Z",
+        "label": "Silicon Data / Ornn OCPI",
+        "executedAt": "2027-01-02T01:02:45Z",
         "links": [
           {
             "label": "Silicon Data Index",
@@ -51298,8 +51298,8 @@
         ],
         "evidenceFlow": [
           {
-            "title": "沿用最近成功序列",
-            "detail": "本次未确认更新，横轴为原始观察日。"
+            "title": "取得数据与核对口径",
+            "detail": "SDLLMTK 12-02–12-22 用 AI Compute Tape 存档补齐，其余用官方日表；重叠 8 日一致。"
           }
         ],
         "metricDefinitions": [
@@ -51777,8 +51777,8 @@
           "agreesWithFlat": false,
           "isNonTrivial": true,
           "claim": "预计 UTC 2027 年 1 月 1 日（北京 1 月 2 日 08:00）Coinbase BTC 日线收盘价低于 48,800 美元。",
-          "status": "待结算",
-          "value": null
+          "status": "命中",
+          "value": 47320.01
         },
         {
           "id": "2027-01-01-2",
@@ -51793,17 +51793,17 @@
           "agreesWithFlat": true,
           "isNonTrivial": false,
           "claim": "预计 UTC 2027 年 1 月 1 日（北京 1 月 2 日 08:00）Coinbase BTC 日线相对币安溢价维持为负（低于 0%）。",
-          "status": "待结算",
-          "value": null
+          "status": "命中",
+          "value": -0.12874356203044215
         }
       ],
       "summary": {
-        "hits": 36,
-        "total": 43,
+        "hits": 37,
+        "total": 44,
         "unchangedBaselineHits": 39,
-        "edgeOverBaseline": -3,
-        "nonTrivialHits": 4,
-        "nonTrivialTotal": 11
+        "edgeOverBaseline": -2,
+        "nonTrivialHits": 5,
+        "nonTrivialTotal": 12
       },
       "source": {
         "label": "事前登记预测台账",
